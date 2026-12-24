@@ -1,16 +1,15 @@
 {
-  "version": "1.24.0",
-  "tag": "v1.24.0",
+  "version": "1.24.1",
+  "tag": "v1.24.1",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.24.0.zip",
-  "bundleChecksum": "fab39f22286822ea54ddf5960372a1b07fe75b25016bdca4c3efb87c223fd212",
-  "title": "Studio biomécanique · Pacer Tempo · SOS 60s · Relance anti-scrolling",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.24.1.zip",
+  "bundleChecksum": "5b79e9698b5d23ab6fa27f0475da1704499b22cdadb9db85c273dfcb6fcfa3e4",
+  "title": "Audit QA mobile · Zéro chevauchement · Alignements & libellés parfaits",
   "notes": [
-    "Modélisations biomécaniques refondues : mannequin anatomique volumétrique, zone musculaire qui s’illumine au pic de tension, trajectoire pointillée, bulle respiration synchronisée, ralenti 0.5× et comparateur interactif « ✅ Bon geste vs ❌ Erreur à éviter ».",
-    "Pacer Tempo 3-1-1 haptique & visuel intégré sur chaque exercice + Rampe d’échauffement guidée (2 min chronométrées) enchaînant direct sur la Série 1.",
-    "Amorçage moteur « SOS 60s » directement sous C’est parti pour briser l’inertie des jours sans envie + compteur identitaire « Victoires contre la flemme » dans Stats.",
-    "Relance sensorielle anti-scrolling à -10s / -5s de fin de repos + Rappel local Android 15 min avant ta prochaine séance planifiée."
+    "Bouton « Replier » déplacé proprement au-dessus de chaque carte : supprime tous les chevauchements avec les badges/boutons (Jour sport, = Hier, + 1 verre d’eau, 6 mois, 14 j, SUBJ-001, 2/8, etc.) et les doublons de chevrons.",
+    "Titres & boutons affinés pour écran 390 px : « Trajectoire & Projection », « SUBJ-001 », « Couloir 50 % → 100 % », « Fixer · H-15 », « Nourri » et champs d’édition d’exercices pleine largeur sans coupure.",
+    "Correction singulier/pluriel (« 1 série ») sur le Récap du mois."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.24.0/PPL-Flux-v1.24.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.24.1/PPL-Flux-v1.24.1.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
