@@ -1,15 +1,14 @@
 {
-  "version": "1.20.0",
-  "tag": "v1.20.0",
+  "version": "1.21.0",
+  "tag": "v1.21.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.20.0.zip",
-  "bundleChecksum": "4ecde283c18b4e6cc4bb41af506969e86d668fe39af236a736fd08160ad3f16c",
-  "title": "Sous-onglets & Blocs rétractables + Détecteur Novice + Niveau unifié",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.21.0.zip",
+  "bundleChecksum": "3368977e59fa12225ac225eb616f30f4b8e891dc6c4b10803bc35b6b77def051",
+  "title": "Trajectoire & Projection Adaptative + Mécanismes d'Attention",
   "notes": [
-    "Sous-onglets propres + blocs rétractables dans Séance (Lancer | Forme & Rituel) et Réglages (Programme | Préférences | App & Données) : fini les longues pages à scroller.",
-    "Détecteur de Profil enrichi pour vrais novices : mode « Me découvrir (hors sport) » basé sur ton quotidien, ta façon de prendre une habitude et ton style émotionnel.",
-    "Niveau & XP 100 % unifiés entre Accueil et Musculture + suppression de la redondance Énergie/Envie."
+    "Nouveau graphique interactif « Trajectoire & Projection » (Stats → Courbes) : compare ta courbe réelle + projetée au Couloir de Réussite 50 % (~73 % des gains) → 100 % et à l'inaction 0 %.",
+    "4 mécanismes de rétention d'attention : Prochain Cap visuel (Déclic Neural → Transformation), bouton « ⚡ Simuler +1 séance », testeur de rythme 1–4 s/sem et mini aperçu sparkline cliquable dès l'écran Séance."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.20.0/PPL-Flux-v1.20.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.21.0/PPL-Flux-v1.21.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
