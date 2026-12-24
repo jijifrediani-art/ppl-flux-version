@@ -1,14 +1,16 @@
 {
-  "version": "1.21.0",
-  "tag": "v1.21.0",
+  "version": "1.22.0",
+  "tag": "v1.22.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.21.0.zip",
-  "bundleChecksum": "3368977e59fa12225ac225eb616f30f4b8e891dc6c4b10803bc35b6b77def051",
-  "title": "Trajectoire & Projection Adaptative + Mécanismes d'Attention",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.22.0.zip",
+  "bundleChecksum": "9110d245d63b9ad92aedc46c75fb4bebfddf9bb369c849637781c56a85ccc98a",
+  "title": "Sections modulables partout · Couloir de Réussite post-séance · Alerte dérive",
   "notes": [
-    "Nouveau graphique interactif « Trajectoire & Projection » (Stats → Courbes) : compare ta courbe réelle + projetée au Couloir de Réussite 50 % (~73 % des gains) → 100 % et à l'inaction 0 %.",
-    "4 mécanismes de rétention d'attention : Prochain Cap visuel (Déclic Neural → Transformation), bouton « ⚡ Simuler +1 séance », testeur de rythme 1–4 s/sem et mini aperçu sparkline cliquable dès l'écran Séance."
+    "Toutes les sections des 4 onglets (Séance, Assiette, Stats, Réglages) sont désormais rétractables en 1 tap et réorganisables (bouton « Organiser » ↑/↓) avec mémorisation automatique.",
+    "Bilan de fin de séance enrichi : vois ton avancée directe dans le Couloir de Réussite (50 % → 100 %), le % de potentiel capté et les caps franchis.",
+    "Alerte proactive si ta trajectoire dérive ou ralentit, avec action 1-tap (Express 30 min, Pivot Maison ou Séance légère).",
+    "Bouton 1-tap « ⚡ Viser X reps / X kg » en séance, Récap 7 jours, 100 % termes novices et export recherche enrichi."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.21.0/PPL-Flux-v1.21.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.22.0/PPL-Flux-v1.22.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
