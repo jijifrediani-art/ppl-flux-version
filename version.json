@@ -1,16 +1,15 @@
 {
-  "version": "1.22.0",
-  "tag": "v1.22.0",
+  "version": "1.22.1",
+  "tag": "v1.22.1",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.22.0.zip",
-  "bundleChecksum": "9110d245d63b9ad92aedc46c75fb4bebfddf9bb369c849637781c56a85ccc98a",
-  "title": "Sections modulables partout · Couloir de Réussite post-séance · Alerte dérive",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.22.1.zip",
+  "bundleChecksum": "45599f68c0820551d02b14a36de730c51ea1d6d666afe4f30b9cbdfeccf0c648",
+  "title": "Écran Séance épuré · Niveau & Anneaux dissociés · Alignement corrigé",
   "notes": [
-    "Toutes les sections des 4 onglets (Séance, Assiette, Stats, Réglages) sont désormais rétractables en 1 tap et réorganisables (bouton « Organiser » ↑/↓) avec mémorisation automatique.",
-    "Bilan de fin de séance enrichi : vois ton avancée directe dans le Couloir de Réussite (50 % → 100 %), le % de potentiel capté et les caps franchis.",
-    "Alerte proactive si ta trajectoire dérive ou ralentit, avec action 1-tap (Express 30 min, Pivot Maison ou Séance légère).",
-    "Bouton 1-tap « ⚡ Viser X reps / X kg » en séance, Récap 7 jours, 100 % termes novices et export recherche enrichi."
+    "Trajectoire épinglée tout en haut sur 1 ligne (sans flèche inutile), suivie juste en dessous du gros bouton « C'est parti ».",
+    "Section Séance placée juste dessous pour régler Type, Salle/Maison, À jeun/Repas fait, Express/Légère (avec explication claire) et voir en direct les exercices associés.",
+    "Carte « Mon niveau & Série + Bouclier » dissociée des « 3 anneaux du jour », double flèche de rétractation supprimée, et onglets « Jour repos / Quêtes sem. / Découverte » parfaitement alignés."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.22.0/PPL-Flux-v1.22.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.22.1/PPL-Flux-v1.22.1.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
