@@ -1,16 +1,16 @@
 {
-  "version": "1.23.0",
-  "tag": "v1.23.0",
+  "version": "1.24.0",
+  "tag": "v1.24.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.23.0.zip",
-  "bundleChecksum": "fe042b075d4d43a52d43ffb7a9ccd5dfda348204382469287b8211c3b8859de1",
-  "title": "Coaching adaptatif · Récap mensuel & Mobilité · Recherche T0–T+90 · Auto-snapshots",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.24.0.zip",
+  "bundleChecksum": "fab39f22286822ea54ddf5960372a1b07fe75b25016bdca4c3efb87c223fd212",
+  "title": "Studio biomécanique · Pacer Tempo · SOS 60s · Relance anti-scrolling",
   "notes": [
-    "Coaching en séance : mémoire des réglages machines par exercice, suggestion de surcharge progressive en 1 tap (+1 kg / +1 rep), et adaptation immédiate (Légère / Express / 1re série) selon ta forme du jour.",
-    "Plaisir & régularité : Récap du mois façon Spotify Wrapped (4 slides + carte PNG 1080×1350) dans Stats → Palmarès, et routine Mobilité express 3 min chronométrée (+35 XP) les jours de repos.",
-    "Recherche & partage : protocole longitudinal automatique BREQ-3 (T0 / T+30 / T+60 / T+90), module consentement + ID anonyme + bundle complet Étude, et partage/import de programme par code PPLFLUX1.",
-    "Sécurité données : points de restauration automatiques (5 derniers) + sauvegarde directe vers Fichiers / Drive."
+    "Modélisations biomécaniques refondues : mannequin anatomique volumétrique, zone musculaire qui s’illumine au pic de tension, trajectoire pointillée, bulle respiration synchronisée, ralenti 0.5× et comparateur interactif « ✅ Bon geste vs ❌ Erreur à éviter ».",
+    "Pacer Tempo 3-1-1 haptique & visuel intégré sur chaque exercice + Rampe d’échauffement guidée (2 min chronométrées) enchaînant direct sur la Série 1.",
+    "Amorçage moteur « SOS 60s » directement sous C’est parti pour briser l’inertie des jours sans envie + compteur identitaire « Victoires contre la flemme » dans Stats.",
+    "Relance sensorielle anti-scrolling à -10s / -5s de fin de repos + Rappel local Android 15 min avant ta prochaine séance planifiée."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.23.0/PPL-Flux-v1.23.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.24.0/PPL-Flux-v1.24.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
