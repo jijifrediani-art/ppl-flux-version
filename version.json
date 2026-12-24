@@ -1,14 +1,15 @@
 {
-  "version": "1.19.1",
-  "tag": "v1.19.1",
+  "version": "1.20.0",
+  "tag": "v1.20.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.19.1.zip",
-  "bundleChecksum": "c5b82ffd38e106128cfb9dcef7b2f52ce7f0c2f9e36a70283bebf83e549dff47",
-  "title": "Détecteur de Profil Sur-Mesure + Correctif OTA SHA-256",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.20.0.zip",
+  "bundleChecksum": "4ecde283c18b4e6cc4bb41af506969e86d668fe39af236a736fd08160ad3f16c",
+  "title": "Sous-onglets & Blocs rétractables + Détecteur Novice + Niveau unifié",
   "notes": [
-    "Inclut le Détecteur de Profil & Programme Sur-Mesure (5 étapes, protection articulaire, splits Corps Complet / PPL / Haut-Bas).",
-    "Correctif définitif OTA auto : ajout de l'empreinte SHA-256 requise par Capgo v9 + bouton « Vérifier les mises à jour auto » dans Réglages."
+    "Sous-onglets propres + blocs rétractables dans Séance (Lancer | Forme & Rituel) et Réglages (Programme | Préférences | App & Données) : fini les longues pages à scroller.",
+    "Détecteur de Profil enrichi pour vrais novices : mode « Me découvrir (hors sport) » basé sur ton quotidien, ta façon de prendre une habitude et ton style émotionnel.",
+    "Niveau & XP 100 % unifiés entre Accueil et Musculture + suppression de la redondance Énergie/Envie."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.19.1/PPL-Flux-v1.19.1.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.20.0/PPL-Flux-v1.20.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
