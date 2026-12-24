@@ -2,13 +2,13 @@
   "version": "1.19.0",
   "tag": "v1.19.0",
   "minNativeVersion": "1.18.2",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.19.0.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.19.0-posix.zip",
   "title": "Détecteur de Profil & Programme Sur-Mesure (60 s)",
   "notes": [
     "Nouveau Détecteur de Profil en 5 étapes dans Réglages : objectif, fréquence (Corps Complet / PPL / Haut-Bas), durée, matériel, zones sensibles et freins personnels.",
     "Protection articulaire automatique (épaules, genoux, bas du dos, poignets/avant-bras) + règles Si… Alors… générées sur mesure.",
     "Aperçu animé cliquable de chaque exercice proposé avant d'appliquer (100 % de tes séances passées préservées)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.18.2/PPL-Flux-v1.18.2.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.19.0/PPL-Flux-v1.19.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
