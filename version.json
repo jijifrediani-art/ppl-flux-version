@@ -1,12 +1,12 @@
 {
-  "version": "1.18.0",
-  "tag": "v1.18.0",
-  "title": "Aperçus animés sur les 47 exercices + Interface 100 % sans jargon",
+  "version": "1.18.1",
+  "tag": "v1.18.1",
+  "title": "Persistance Question du jour corrigée + Détail séance sous C'est parti",
   "notes": [
-    "Clique sur n'importe quel exercice du Catalogue ou de l'aperçu pré-séance pour voir son animation, ses muscles ciblés et ses conseils.",
-    "3 nouvelles animations dédiées (Élévations latérales, Soulevé de terre roumain, Leg extension) : 100 % des 47 exercices couverts.",
-    "Vocabulaire 100 % clair pour novices (État de forme, Humeur globale, Difficulté 0-10, Profil motivation) — données scientifiques intactes dans les exports CSV."
+    "Correction définitive : ta réponse à la Question du jour (et tes XP Musculture, jours repos & bilans motivation) reste bien enregistrée quand tu quittes et rouvres l'app.",
+    "L'anneau Musculture se verrouille proprement (« Fait ✓ ») une fois validé pour la journée.",
+    "Le détail de la séance (avec aperçus animés au clic) s'affiche désormais juste sous le bouton « C'est parti »."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.18.0/PPL-Flux-v1.18.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.18.1/PPL-Flux-v1.18.1.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
