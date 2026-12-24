@@ -1,12 +1,13 @@
 {
-  "version": "1.18.2",
-  "tag": "v1.18.2",
+  "version": "1.19.0",
+  "tag": "v1.19.0",
   "minNativeVersion": "1.18.2",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.18.2.zip",
-  "title": "Mises à jour 100 % automatiques (zéro reconnexion GitHub !)",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.19.0.zip",
+  "title": "Détecteur de Profil & Programme Sur-Mesure (60 s)",
   "notes": [
-    "Dernière installation APK manuelle : à partir de cette version, toutes les futures mises à jour se téléchargent et s'installent toutes seules à l'ouverture, sans connexion GitHub ni clic.",
-    "Inclut aussi les aperçus animés sur les 47 exercices, le vocabulaire 100 % clair, la persistance corrigée de la Question du jour et le détail séance sous C'est parti."
+    "Nouveau Détecteur de Profil en 5 étapes dans Réglages : objectif, fréquence (Corps Complet / PPL / Haut-Bas), durée, matériel, zones sensibles et freins personnels.",
+    "Protection articulaire automatique (épaules, genoux, bas du dos, poignets/avant-bras) + règles Si… Alors… générées sur mesure.",
+    "Aperçu animé cliquable de chaque exercice proposé avant d'appliquer (100 % de tes séances passées préservées)."
   ],
   "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.18.2/PPL-Flux-v1.18.2.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
