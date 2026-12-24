@@ -1,11 +1,11 @@
 {
-  "version": "1.16.6",
-  "tag": "v1.16.6",
-  "title": "Photo IA sans clé + Pop-up mise à jour auto",
+  "version": "1.16.7",
+  "tag": "v1.16.7",
+  "title": "Mises à jour auto 100 % GitHub + Photo IA native",
   "notes": [
-    "Photo IA d'assiette active directement sans clé Google.",
-    "Pop-up automatique à l'ouverture dès qu'une nouvelle version est prête à installer."
+    "Pop-up automatique dès qu'une nouvelle version est publiée (100 % GitHub, sans Netlify).",
+    "Photo IA d'assiette directement opérationnelle dans l'app Android (client natif, sans clé obligatoire)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.16.6/PPL-Flux-v1.16.6.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.16.7/PPL-Flux-v1.16.7.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
