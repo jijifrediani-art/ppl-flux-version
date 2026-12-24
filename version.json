@@ -1,16 +1,16 @@
 {
-  "version": "1.22.2",
-  "tag": "v1.22.2",
+  "version": "1.23.0",
+  "tag": "v1.23.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.22.2.zip",
-  "bundleChecksum": "7da857e5cb65ee6c123971e2b0bcc1134669b2f7f173e226b973b056f76d528e",
-  "title": "Exercices dissociés · Couronne XP sur Stats · Série & Gel centrés",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.23.0.zip",
+  "bundleChecksum": "fe042b075d4d43a52d43ffb7a9ccd5dfda348204382469287b8211c3b8859de1",
+  "title": "Coaching adaptatif · Récap mensuel & Mobilité · Recherche T0–T+90 · Auto-snapshots",
   "notes": [
-    "Tous les anciens exercices combinés (ex. Tirage vertical poulie / machine, Rowing haltère / machine…) sont automatiquement dissociés en 1 mouvement unique (sans perdre ton historique).",
-    "Visualisation des mouvements corrigée : la carte musculaire est centrée au-dessus des badges de muscles, plus aucun débordement hors écran.",
-    "Onglet Stats : icône Couronne entourée d’un cercle de progression XP + niveau actuel en haut à droite, avec la carte Niveau détaillée dans Stats → Palmarès.",
-    "Série en cours + Gel centrés directement sous « C'est parti » hors carte, bouton « Organiser » déplacé tout en bas, et bilan forme optionnel (« Passer » en 1 tap) déplacé au démarrage de la séance."
+    "Coaching en séance : mémoire des réglages machines par exercice, suggestion de surcharge progressive en 1 tap (+1 kg / +1 rep), et adaptation immédiate (Légère / Express / 1re série) selon ta forme du jour.",
+    "Plaisir & régularité : Récap du mois façon Spotify Wrapped (4 slides + carte PNG 1080×1350) dans Stats → Palmarès, et routine Mobilité express 3 min chronométrée (+35 XP) les jours de repos.",
+    "Recherche & partage : protocole longitudinal automatique BREQ-3 (T0 / T+30 / T+60 / T+90), module consentement + ID anonyme + bundle complet Étude, et partage/import de programme par code PPLFLUX1.",
+    "Sécurité données : points de restauration automatiques (5 derniers) + sauvegarde directe vers Fichiers / Drive."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.22.2/PPL-Flux-v1.22.2.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.23.0/PPL-Flux-v1.23.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
