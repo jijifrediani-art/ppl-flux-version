@@ -1,13 +1,12 @@
 {
-  "version": "1.17.0",
-  "tag": "v1.17.0",
-  "title": "Pack Addictivité V17 : Fantôme Live, Quêtes, Bouclier & Notifs Android",
+  "version": "1.18.0",
+  "tag": "v1.18.0",
+  "title": "Aperçus animés sur les 47 exercices + Interface 100 % sans jargon",
   "notes": [
-    "Duel Fantôme en direct sur chaque série : alerte +1 rep = Record + fanfare dorée.",
-    "Quêtes hebdomadaires, Bouclier d'élan (protège 1 jour manqué) et Cartes Découverte.",
-    "Fin de séance Peak-End : compteur XP animé, passage de rang + Carte Trophée PNG.",
-    "Notifications natives Android : chrono écran verrouillé + rappel doux du soir (10 s)."
+    "Clique sur n'importe quel exercice du Catalogue ou de l'aperçu pré-séance pour voir son animation, ses muscles ciblés et ses conseils.",
+    "3 nouvelles animations dédiées (Élévations latérales, Soulevé de terre roumain, Leg extension) : 100 % des 47 exercices couverts.",
+    "Vocabulaire 100 % clair pour novices (État de forme, Humeur globale, Difficulté 0-10, Profil motivation) — données scientifiques intactes dans les exports CSV."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.17.0/PPL-Flux-v1.17.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.18.0/PPL-Flux-v1.18.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
