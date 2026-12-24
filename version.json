@@ -1,11 +1,13 @@
 {
-  "version": "1.16.7",
-  "tag": "v1.16.7",
-  "title": "Mises à jour auto 100 % GitHub + Photo IA native",
+  "version": "1.17.0",
+  "tag": "v1.17.0",
+  "title": "Pack Addictivité V17 : Fantôme Live, Quêtes, Bouclier & Notifs Android",
   "notes": [
-    "Pop-up automatique dès qu'une nouvelle version est publiée (100 % GitHub, sans Netlify).",
-    "Photo IA d'assiette directement opérationnelle dans l'app Android (client natif, sans clé obligatoire)."
+    "Duel Fantôme en direct sur chaque série : alerte +1 rep = Record + fanfare dorée.",
+    "Quêtes hebdomadaires, Bouclier d'élan (protège 1 jour manqué) et Cartes Découverte.",
+    "Fin de séance Peak-End : compteur XP animé, passage de rang + Carte Trophée PNG.",
+    "Notifications natives Android : chrono écran verrouillé + rappel doux du soir (10 s)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.16.7/PPL-Flux-v1.16.7.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.17.0/PPL-Flux-v1.17.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
