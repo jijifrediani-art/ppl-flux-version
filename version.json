@@ -1,14 +1,14 @@
 {
-  "version": "1.19.0",
-  "tag": "v1.19.0",
-  "minNativeVersion": "1.18.2",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.19.0-posix.zip",
-  "title": "Détecteur de Profil & Programme Sur-Mesure (60 s)",
+  "version": "1.19.1",
+  "tag": "v1.19.1",
+  "minNativeVersion": "1.19.1",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.19.1.zip",
+  "bundleChecksum": "c5b82ffd38e106128cfb9dcef7b2f52ce7f0c2f9e36a70283bebf83e549dff47",
+  "title": "Détecteur de Profil Sur-Mesure + Correctif OTA SHA-256",
   "notes": [
-    "Nouveau Détecteur de Profil en 5 étapes dans Réglages : objectif, fréquence (Corps Complet / PPL / Haut-Bas), durée, matériel, zones sensibles et freins personnels.",
-    "Protection articulaire automatique (épaules, genoux, bas du dos, poignets/avant-bras) + règles Si… Alors… générées sur mesure.",
-    "Aperçu animé cliquable de chaque exercice proposé avant d'appliquer (100 % de tes séances passées préservées)."
+    "Inclut le Détecteur de Profil & Programme Sur-Mesure (5 étapes, protection articulaire, splits Corps Complet / PPL / Haut-Bas).",
+    "Correctif définitif OTA auto : ajout de l'empreinte SHA-256 requise par Capgo v9 + bouton « Vérifier les mises à jour auto » dans Réglages."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.19.0/PPL-Flux-v1.19.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.19.1/PPL-Flux-v1.19.1.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
