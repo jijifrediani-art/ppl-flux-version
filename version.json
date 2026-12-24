@@ -1,15 +1,16 @@
 {
-  "version": "1.22.1",
-  "tag": "v1.22.1",
+  "version": "1.22.2",
+  "tag": "v1.22.2",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.22.1.zip",
-  "bundleChecksum": "45599f68c0820551d02b14a36de730c51ea1d6d666afe4f30b9cbdfeccf0c648",
-  "title": "Écran Séance épuré · Niveau & Anneaux dissociés · Alignement corrigé",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.22.2.zip",
+  "bundleChecksum": "7da857e5cb65ee6c123971e2b0bcc1134669b2f7f173e226b973b056f76d528e",
+  "title": "Exercices dissociés · Couronne XP sur Stats · Série & Gel centrés",
   "notes": [
-    "Trajectoire épinglée tout en haut sur 1 ligne (sans flèche inutile), suivie juste en dessous du gros bouton « C'est parti ».",
-    "Section Séance placée juste dessous pour régler Type, Salle/Maison, À jeun/Repas fait, Express/Légère (avec explication claire) et voir en direct les exercices associés.",
-    "Carte « Mon niveau & Série + Bouclier » dissociée des « 3 anneaux du jour », double flèche de rétractation supprimée, et onglets « Jour repos / Quêtes sem. / Découverte » parfaitement alignés."
+    "Tous les anciens exercices combinés (ex. Tirage vertical poulie / machine, Rowing haltère / machine…) sont automatiquement dissociés en 1 mouvement unique (sans perdre ton historique).",
+    "Visualisation des mouvements corrigée : la carte musculaire est centrée au-dessus des badges de muscles, plus aucun débordement hors écran.",
+    "Onglet Stats : icône Couronne entourée d’un cercle de progression XP + niveau actuel en haut à droite, avec la carte Niveau détaillée dans Stats → Palmarès.",
+    "Série en cours + Gel centrés directement sous « C'est parti » hors carte, bouton « Organiser » déplacé tout en bas, et bilan forme optionnel (« Passer » en 1 tap) déplacé au démarrage de la séance."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.22.1/PPL-Flux-v1.22.1.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.22.2/PPL-Flux-v1.22.2.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
