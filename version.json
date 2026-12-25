@@ -1,15 +1,15 @@
 {
-  "version": "1.28.0",
-  "tag": "v1.28.0",
+  "version": "1.29.0",
+  "tag": "v1.29.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.28.0.zip",
-  "bundleChecksum": "8f171cc183de0fe89116d76d3d371865d709136d48dc75cedd71146b72dfcf10",
-  "title": "Coach adaptatif, Menu 3–5 j, Protocole Pilote & Super-pouvoirs Android",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.29.0.zip",
+  "bundleChecksum": "00bb4bf50c7d5b1c1dc549eb2e453de85a8920bf80fa0b737e213ee94697413f",
+  "title": "Interface épurée, saisie vocale intégrée & mode Décrire 100 % sans photo",
   "notes": [
-    "Coach Adaptatif : suivi discret des gênes articulaires en fin de séance, alertes de protection & détection de plateaux, et nouvelle carte « Coach du dimanche · 7 j » (sport + protéines + pas/poids + 1 micro-objectif).",
-    "Menu 3–5 jours & Courses consolidées dans Assiette → Recettes : génère un menu varié calé sur tes jours de sport, soustrait automatiquement ton frigo et envoie la liste consolidée dans Frigo → Ma liste de courses.",
-    "Assistant complet 60 s (Sport + Alimentation + Maison), Protocole Pilote N-of-1 dans Stats → Progrès, suivi Pas & Sommeil (NEAT / Health Connect), plus Widget Android 3 anneaux & Chrono live écran verrouillé prêts dans l’APK v1.28.0."
+    "Correction complète du mode « Parler / Écrire » dans Assiette : fonctionne désormais 100 % sans photo (plus jamais d’erreur « Image manquante »), même hors-ligne, grâce à l’estimateur culinaire français intégré.",
+    "Vraie saisie vocale en français (« Dicter à la voix » dans Assiette et « Parler » dans Frigo → Retour de courses) avec micro intégré.",
+    "Interface nettement plus épurée et lisible : suppression des doubles titres au-dessus des cartes, Assiette simplifiée en 3 onglets (Aujourd’hui · Recettes & Frigo · Poids & Suivi) avec 2 gros boutons clairs (Photo / Parler), Options regroupées sur Séance et outils Recherche avancés repliés par défaut."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.28.0/PPL-Flux-v1.28.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.29.0/PPL-Flux-v1.29.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
