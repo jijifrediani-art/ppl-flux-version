@@ -1,15 +1,15 @@
 {
-  "version": "1.27.0",
-  "tag": "v1.27.0",
+  "version": "1.27.1",
+  "tag": "v1.27.1",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.27.0.zip",
-  "bundleChecksum": "2dd480dd4fd50cf98f20de8a4e2048a9c5ba6f8c757363bb0bbfeeb325cf4866",
-  "title": "Scan caméra code-barres, Liste de courses auto, Album 7 j & Pont Assiette ↔ Perfs",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.27.1.zip",
+  "bundleChecksum": "093f42de57d4a089ab558322bc13f7f925a104f3c87f3dd4afc8277d21cf7552",
+  "title": "Polissage UX complet (4 onglets audités sur mobile)",
   "notes": [
-    "Pack Zéro Friction : vrai scanner caméra pour les codes-barres, file d’attente photo hors-ligne (ne perds plus une assiette sans 4G), bouton ½ portion + édition rapide de chaque repas et sélecteur ×0,75 / ×1 / ×1,5 / ×2 (batch cooking) sur les recettes.",
-    "Pack Courses & Plaisir : liste de courses auto-remplie (depuis frigo vidé, placard à racheter ou + manquants d’une recette) avec 1-tap « Ranger dans le frigo », album photo 7 jours et astuces NutriCulture contextuelles cliquables.",
-    "Pack Science & Recherche : nouvelle carte « Assiette, Digestion & Perfs PPL » dans Stats → Progrès + export CSV recherche enrichi (glucides/protéines/kcal de la veille J-1 et digestion du jour)."
+    "Séance : prévisualisation animée (👁) directement dans les alternatives avant départ, noms d’exercices lisibles sans coupure, modale récap sans double scrollbar et libellé « Fixer + Rappel » plus clair.",
+    "Assiette & Frigo : créateur de repas favori affiché directement dans « Repas du jour », digestion « Lourde » en ambre, pluriels corrigés (1 verre, 1 série, 2 gousses), quantités de recettes mieux arrondies en batch cooking et icône ticket française.",
+    "Stats & Réglages : fin de la fuite de bannière dans Sauvegarde JSON, titres complets dans le Détecteur de profil, règles « Si… Alors… » multi-lignes, état vide propre pour la courbe de force et boutons tactiles agrandis (≥ 32 px)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.27.0/PPL-Flux-v1.27.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.27.1/PPL-Flux-v1.27.1.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
