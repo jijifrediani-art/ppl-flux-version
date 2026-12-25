@@ -1,15 +1,15 @@
 {
-  "version": "1.29.0",
-  "tag": "v1.29.0",
+  "version": "1.30.0",
+  "tag": "v1.30.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.29.0.zip",
-  "bundleChecksum": "00bb4bf50c7d5b1c1dc549eb2e453de85a8920bf80fa0b737e213ee94697413f",
-  "title": "Interface épurée, saisie vocale intégrée & mode Décrire 100 % sans photo",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.30.0.zip",
+  "bundleChecksum": "1e2e478ed4ff51fc8928e96c970b94061c28adc48b707976374e621af61b810d",
+  "title": "Tuto guidé A à Z, IA Coach 100 % locale hors-ligne & micro natif Android",
   "notes": [
-    "Correction complète du mode « Parler / Écrire » dans Assiette : fonctionne désormais 100 % sans photo (plus jamais d’erreur « Image manquante »), même hors-ligne, grâce à l’estimateur culinaire français intégré.",
-    "Vraie saisie vocale en français (« Dicter à la voix » dans Assiette et « Parler » dans Frigo → Retour de courses) avec micro intégré.",
-    "Interface nettement plus épurée et lisible : suppression des doubles titres au-dessus des cartes, Assiette simplifiée en 3 onglets (Aujourd’hui · Recettes & Frigo · Poids & Suivi) avec 2 gros boutons clairs (Photo / Parler), Options regroupées sur Séance et outils Recherche avancés repliés par défaut."
+    "Nouveau Tuto guidé interactif de A à Z (8 étapes) qui accompagne l’utilisateur sur chaque onglet à la première connexion et reste accessible partout via « Aide » (guide de la page en cours + tuto complet) en haut à droite.",
+    "Nouvelle IA Coach 100 % locale et hors-ligne (« IA Coach » en haut à droite) connectée à tes vraies données (prochaine séance, protéines/kcal restantes jour ON/OFF, frigo, gênes articulaires, régularité) + amélioration automatique Gemini si clé configurée.",
+    "Correction du micro bloqué sur Android : pont natif RecognizerIntent Google Speech dans l’APK v1.30.0 + repli clavier instantané (micro du clavier Android) sur les versions APK antérieures."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.29.0/PPL-Flux-v1.29.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.30.0/PPL-Flux-v1.30.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
