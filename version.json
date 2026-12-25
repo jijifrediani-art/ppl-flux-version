@@ -1,15 +1,15 @@
 {
-  "version": "1.24.1",
-  "tag": "v1.24.1",
+  "version": "1.25.0",
+  "tag": "v1.25.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.24.1.zip",
-  "bundleChecksum": "5b79e9698b5d23ab6fa27f0475da1704499b22cdadb9db85c273dfcb6fcfa3e4",
-  "title": "Audit QA mobile · Zéro chevauchement · Alignements & libellés parfaits",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.25.0.zip",
+  "bundleChecksum": "7e0782562537d87bc1316a6fd416c934086088f057d76dbbe7ad284476a212bf",
+  "title": "Switch 1-tap partout · Inventaire Maison · 100 % scénettes corrigées",
   "notes": [
-    "Bouton « Replier » déplacé proprement au-dessus de chaque carte : supprime tous les chevauchements avec les badges/boutons (Jour sport, = Hier, + 1 verre d’eau, 6 mois, 14 j, SUBJ-001, 2/8, etc.) et les doublons de chevrons.",
-    "Titres & boutons affinés pour écran 390 px : « Trajectoire & Projection », « SUBJ-001 », « Couloir 50 % → 100 % », « Fixer · H-15 », « Nourri » et champs d’édition d’exercices pleine largeur sans coupure.",
-    "Correction singulier/pluriel (« 1 série ») sur le Récap du mois."
+    "Audit complet des 64 exercices du catalogue : 16 scénettes corrigées/créées pour correspondre exactement au mouvement (Pompes diamant au sol ≠ Dips sur chaise, Squat gobelet ≠ Presse à cuisses, Oiseau haltères ≠ Facepull, Développé incliné 30°, Chest Press assis, Tirage horizontal poulie, Tractions barre, Slider Leg Curl au sol, Hip Thrust banc, Curl incliné, etc.).",
+    "Switch d’alternative en 1 tap (bouton ⇄ Changer) directement sur chaque exercice AVANT la séance et PENDANT la séance, avec aperçu animé immédiat.",
+    "Inventaire matériel Maison (Chaise, Table, Serviette, Sac lesté, Marche, Barre de traction, Élastiques) dans Réglages → Programme et en mode Maison : adapte automatiquement tes séances et masque tout exercice impossible sans ton matériel."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.24.1/PPL-Flux-v1.24.1.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.25.0/PPL-Flux-v1.25.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
