@@ -1,15 +1,15 @@
 {
-  "version": "1.26.0",
-  "tag": "v1.26.0",
+  "version": "1.27.0",
+  "tag": "v1.27.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.26.0.zip",
-  "bundleChecksum": "d0173835d32c04b709a74d51231a4780fbf15771d42cdd0d3da04647c2cf40ab",
-  "title": "Assiette V2, Carnet de Recettes, Frigo intelligent & NutriCulture",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.27.0.zip",
+  "bundleChecksum": "2dd480dd4fd50cf98f20de8a4e2048a9c5ba6f8c757363bb0bbfeeb325cf4866",
+  "title": "Scan caméra code-barres, Liste de courses auto, Album 7 j & Pont Assiette ↔ Perfs",
   "notes": [
-    "Photo IA calibrée sur ton profil (aliments bruts, œufs, fruits frais, laitages brebis/chèvre ou fromage lait cru, zéro bœuf) + album visuel du jour, Re-manger en 1 tap, dictée sans photo, code-barres Open Food Facts et pastilles +huile/+fromage.",
-    "Nouveau carnet de 18 recettes sur-mesure triées selon ton frigo, ton appétit, ta digestion et tes habitudes + générateur IA « Ingrédients ou Photo → Recette idéale » avec conseils d’optimisation et détection de doublons.",
-    "Nouvel onglet Frigo intelligent (scan ticket de caisse, photo du frigo → 3 idées immédiates, dictée retour de courses et déduction automatique à chaque repas) + 5 formations express NutriCulture dans Stats → Musculture."
+    "Pack Zéro Friction : vrai scanner caméra pour les codes-barres, file d’attente photo hors-ligne (ne perds plus une assiette sans 4G), bouton ½ portion + édition rapide de chaque repas et sélecteur ×0,75 / ×1 / ×1,5 / ×2 (batch cooking) sur les recettes.",
+    "Pack Courses & Plaisir : liste de courses auto-remplie (depuis frigo vidé, placard à racheter ou + manquants d’une recette) avec 1-tap « Ranger dans le frigo », album photo 7 jours et astuces NutriCulture contextuelles cliquables.",
+    "Pack Science & Recherche : nouvelle carte « Assiette, Digestion & Perfs PPL » dans Stats → Progrès + export CSV recherche enrichi (glucides/protéines/kcal de la veille J-1 et digestion du jour)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.26.0/PPL-Flux-v1.26.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.27.0/PPL-Flux-v1.27.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
