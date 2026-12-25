@@ -1,15 +1,15 @@
 {
-  "version": "1.30.0",
-  "tag": "v1.30.0",
+  "version": "1.30.1",
+  "tag": "v1.30.1",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.30.0.zip",
-  "bundleChecksum": "1e2e478ed4ff51fc8928e96c970b94061c28adc48b707976374e621af61b810d",
-  "title": "Tuto guidé A à Z, IA Coach 100 % locale hors-ligne & micro natif Android",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.30.1.zip",
+  "bundleChecksum": "27d08bb195b5d5c0c7ca0f895230dc10e0ec3f72cdddb37a3e71876647220995",
+  "title": "Correction d’un ingrédient photo en 1 tap & recalcul automatique",
   "notes": [
-    "Nouveau Tuto guidé interactif de A à Z (8 étapes) qui accompagne l’utilisateur sur chaque onglet à la première connexion et reste accessible partout via « Aide » (guide de la page en cours + tuto complet) en haut à droite.",
-    "Nouvelle IA Coach 100 % locale et hors-ligne (« IA Coach » en haut à droite) connectée à tes vraies données (prochaine séance, protéines/kcal restantes jour ON/OFF, frigo, gênes articulaires, régularité) + amélioration automatique Gemini si clé configurée.",
-    "Correction du micro bloqué sur Android : pont natif RecognizerIntent Google Speech dans l’APK v1.30.0 + repli clavier instantané (micro du clavier Android) sur les versions APK antérieures."
+    "Sur le résultat d’une photo d’assiette, chaque ingrédient détecté est désormais cliquable (icône crayon) : touche par exemple « thon émietté », tape « chapon » et valide « Remplacer & recalculer » (ou « Retirer ») pour mettre à jour le titre, les calories et les protéines en 1 seconde.",
+    "Le bouton « Modifier nom / kcal » permet aussi de renommer directement le repas avant d’enregistrer.",
+    "Calibrage au gramme exact amélioré pour le thon et les poissons blancs dans l’estimateur local."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.30.0/PPL-Flux-v1.30.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.30.1/PPL-Flux-v1.30.1.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
