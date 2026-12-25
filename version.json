@@ -1,15 +1,15 @@
 {
-  "version": "1.30.1",
-  "tag": "v1.30.1",
+  "version": "1.31.0",
+  "tag": "v1.31.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.30.1.zip",
-  "bundleChecksum": "27d08bb195b5d5c0c7ca0f895230dc10e0ec3f72cdddb37a3e71876647220995",
-  "title": "Correction d’un ingrédient photo en 1 tap & recalcul automatique",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.31.0.zip",
+  "bundleChecksum": "7507ef9a7707557b602bc034708fb64d9adcee21817fe7e35bb9d9e5679882f5",
+  "title": "Meal Planner 1 à 6 prises/jour calibré sur ta balance & Académie 30h de cours",
   "notes": [
-    "Sur le résultat d’une photo d’assiette, chaque ingrédient détecté est désormais cliquable (icône crayon) : touche par exemple « thon émietté », tape « chapon » et valide « Remplacer & recalculer » (ou « Retirer ») pour mettre à jour le titre, les calories et les protéines en 1 seconde.",
-    "Le bouton « Modifier nom / kcal » permet aussi de renommer directement le repas avant d’enregistrer.",
-    "Calibrage au gramme exact amélioré pour le thon et les poissons blancs dans l’estimateur local."
+    "Meal Planner étendu de 1 à 6 repas/collations par jour (OMAD, 16/8, 2 repas + collation, jusqu’à 3 repas + 3 collations) avec 8 nouvelles collations/petits-déjeuners bruts.",
+    "Calibrage automatique sur ta balance énergétique (jours Sport ON / Repos OFF), ton objectif (Affiner / Équilibre / Prise muscle) et ta cible protéines avec multiplicateurs de portion auto-ajustés et recalibrage instantané quand tu changes un plat.",
+    "Nouvelle Académie PPL Flux de 30h00 (dans Stats → Musculture → Académie 30h) : 6 modules de 5h (30 chapitres complets · cours scientifiques, ateliers pratiques terrain, 90 questions d’examen, suivi d’heures validées et certificats module)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.30.1/PPL-Flux-v1.30.1.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.31.0/PPL-Flux-v1.31.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
