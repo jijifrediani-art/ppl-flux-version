@@ -1,15 +1,15 @@
 {
-  "version": "1.27.1",
-  "tag": "v1.27.1",
+  "version": "1.28.0",
+  "tag": "v1.28.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.27.1.zip",
-  "bundleChecksum": "093f42de57d4a089ab558322bc13f7f925a104f3c87f3dd4afc8277d21cf7552",
-  "title": "Polissage UX complet (4 onglets audités sur mobile)",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.28.0.zip",
+  "bundleChecksum": "8f171cc183de0fe89116d76d3d371865d709136d48dc75cedd71146b72dfcf10",
+  "title": "Coach adaptatif, Menu 3–5 j, Protocole Pilote & Super-pouvoirs Android",
   "notes": [
-    "Séance : prévisualisation animée (👁) directement dans les alternatives avant départ, noms d’exercices lisibles sans coupure, modale récap sans double scrollbar et libellé « Fixer + Rappel » plus clair.",
-    "Assiette & Frigo : créateur de repas favori affiché directement dans « Repas du jour », digestion « Lourde » en ambre, pluriels corrigés (1 verre, 1 série, 2 gousses), quantités de recettes mieux arrondies en batch cooking et icône ticket française.",
-    "Stats & Réglages : fin de la fuite de bannière dans Sauvegarde JSON, titres complets dans le Détecteur de profil, règles « Si… Alors… » multi-lignes, état vide propre pour la courbe de force et boutons tactiles agrandis (≥ 32 px)."
+    "Coach Adaptatif : suivi discret des gênes articulaires en fin de séance, alertes de protection & détection de plateaux, et nouvelle carte « Coach du dimanche · 7 j » (sport + protéines + pas/poids + 1 micro-objectif).",
+    "Menu 3–5 jours & Courses consolidées dans Assiette → Recettes : génère un menu varié calé sur tes jours de sport, soustrait automatiquement ton frigo et envoie la liste consolidée dans Frigo → Ma liste de courses.",
+    "Assistant complet 60 s (Sport + Alimentation + Maison), Protocole Pilote N-of-1 dans Stats → Progrès, suivi Pas & Sommeil (NEAT / Health Connect), plus Widget Android 3 anneaux & Chrono live écran verrouillé prêts dans l’APK v1.28.0."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.27.1/PPL-Flux-v1.27.1.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.28.0/PPL-Flux-v1.28.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
