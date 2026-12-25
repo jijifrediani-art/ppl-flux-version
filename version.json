@@ -1,15 +1,15 @@
 {
-  "version": "1.31.0",
-  "tag": "v1.31.0",
+  "version": "1.32.0",
+  "tag": "v1.32.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.31.0.zip",
-  "bundleChecksum": "7507ef9a7707557b602bc034708fb64d9adcee21817fe7e35bb9d9e5679882f5",
-  "title": "Meal Planner 1 à 6 prises/jour calibré sur ta balance & Académie 30h de cours",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.32.0.zip",
+  "bundleChecksum": "a22bbc7e0cea65066c7aa2a580dab5feb3d2432fea3593658694157c69f50e47",
+  "title": "Académie pluriannuelle 80h00 (Master Nutrition Moléculaire 10 Niveaux) & Révision continue",
   "notes": [
-    "Meal Planner étendu de 1 à 6 repas/collations par jour (OMAD, 16/8, 2 repas + collation, jusqu’à 3 repas + 3 collations) avec 8 nouvelles collations/petits-déjeuners bruts.",
-    "Calibrage automatique sur ta balance énergétique (jours Sport ON / Repos OFF), ton objectif (Affiner / Équilibre / Prise muscle) et ta cible protéines avec multiplicateurs de portion auto-ajustés et recalibrage instantané quand tu changes un plat.",
-    "Nouvelle Académie PPL Flux de 30h00 (dans Stats → Musculture → Académie 30h) : 6 modules de 5h (30 chapitres complets · cours scientifiques, ateliers pratiques terrain, 90 questions d’examen, suivi d’heures validées et certificats module)."
+    "Intégration intégrale de tes recherches Gemini (10 Niveaux de la Nutrition Basique à la Nutrition Moléculaire) dans 4 Cycles Master (50h00 · 18 chapitres · 54 questions d’examen) avec prémisse hypothético-déductive, tableaux comparatifs, schémas mTORC1/hormèse, limites de falsification et Protocole Intégré Journée Type 16/8.",
+    "Académie PPL Flux portée à 80h00 pluriannuelles (Année 1 Socle 30h + Année 2–3 Master Moléculaire 50h · 10 modules · 48 chapitres · 144 questions d’examen).",
+    "Nouvel onglet « Révision Continue (SRS) » : tirages espacés de 5 questions ciblées sur tes chapitres validés pour ancrer les acquis sur plusieurs années (+35 XP)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.31.0/PPL-Flux-v1.31.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.32.0/PPL-Flux-v1.32.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
