@@ -1,14 +1,15 @@
 {
-  "version": "1.25.1",
-  "tag": "v1.25.1",
+  "version": "1.26.0",
+  "tag": "v1.26.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.25.1.zip",
-  "bundleChecksum": "16b8dd0560ec01b8c0aa93025db2435d61b283506afef2b5eb4d178c7034b3fa",
-  "title": "Pesée fiable : heure, déduction tenue & marge d’erreur balance",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.26.0.zip",
+  "bundleChecksum": "d0173835d32c04b709a74d51231a4780fbf15771d42cdd0d3da04647c2cf40ab",
+  "title": "Assiette V2, Carnet de Recettes, Frigo intelligent & NutriCulture",
   "notes": [
-    "Nouvelle carte « Pesée fiable » dans Assiette : rappel idéal (en sous-vêtements le matin à jeun), sélection de la tenue portée avec déduction automatique (-0,35 kg légère / -0,6 kg sport / -1,1 kg habillé), heure de pesée et précision de ta balance (±0,1 / ±0,2 / ±0,5 kg).",
-    "Affichage en direct du poids net estimé ± fourchette d’incertitude + pondération intelligente de la courbe lissée (une pesée du soir ne fausse plus ta tendance du matin) avec barres d’erreur sur le graphique."
+    "Photo IA calibrée sur ton profil (aliments bruts, œufs, fruits frais, laitages brebis/chèvre ou fromage lait cru, zéro bœuf) + album visuel du jour, Re-manger en 1 tap, dictée sans photo, code-barres Open Food Facts et pastilles +huile/+fromage.",
+    "Nouveau carnet de 18 recettes sur-mesure triées selon ton frigo, ton appétit, ta digestion et tes habitudes + générateur IA « Ingrédients ou Photo → Recette idéale » avec conseils d’optimisation et détection de doublons.",
+    "Nouvel onglet Frigo intelligent (scan ticket de caisse, photo du frigo → 3 idées immédiates, dictée retour de courses et déduction automatique à chaque repas) + 5 formations express NutriCulture dans Stats → Musculture."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.25.1/PPL-Flux-v1.25.1.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.26.0/PPL-Flux-v1.26.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
