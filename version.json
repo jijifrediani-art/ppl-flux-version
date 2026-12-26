@@ -1,14 +1,15 @@
 {
-  "version": "1.38.0",
-  "tag": "v1.38.0",
+  "version": "1.39.0",
+  "tag": "v1.39.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.38.0.zip",
-  "bundleChecksum": "29a586d9bf73c2c10e28a879320d002d7797dee08b163ffaa45b2a5165a9ff5e",
-  "title": "Tiroir « Outils » en lignes pleine largeur & zéro doublon sur Séance",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.39.0.zip",
+  "bundleChecksum": "d58b6ef7f36c9bf86172a223f6ee3b6e8c33f69821abb9f4d08fb8f04f0d26ca",
+  "title": "Pré-parcours logique en 6 étapes, phrases d’action claires & rappels anti-oubli",
   "notes": [
-    "Nouveau design du tiroir « Outils » : chaque outil s’affiche désormais sur un rectangle pleine largeur (1 ligne par outil avec icône, titre, sous-titre et pastille live), bien plus lisible et agréable au pouce qu’une grille de carrés.",
-    "Suppression du doublon « Exercices » dans le tiroir Outils de l’onglet Séance : le bouton dédié « Voir & adapter les 4 exercices » reste directement sur l’écran principal, et le tiroir Outils affiche uniquement Anneaux et Rituel (Outils 2)."
+    "Nouveau Pré-parcours guidé en 6 étapes logiques (Profil & Matériel → 1re séance → 1re assiette → Frigo/Menu → 3 pesées fiables → Quiz/Académie) : 1 petite ligne discrète « Étape suivante » en haut qui disparaît automatiquement une fois les 6 étapes bouclées, + vue complète dépliable dans le tiroir Outils + guidage par Lumy.",
+    "Tous les outils des 4 tiroirs sont désormais classés par ordre logique d’utilité avec une vraie phrase d’action évocatrice qui explique concrètement ce que tu peux y faire.",
+    "Signaux anti-oubli intelligents : le bouton Outils et chaque ligne du tiroir affichent discrètement ce qui mérite ton attention (produits qui périment, courses à cocher, pesée en retard, anneau presque fermé, sauvegarde JSON)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.38.0/PPL-Flux-v1.38.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.39.0/PPL-Flux-v1.39.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
