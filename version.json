@@ -1,15 +1,15 @@
 {
-  "version": "1.39.0",
-  "tag": "v1.39.0",
-  "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.39.0.zip",
-  "bundleChecksum": "d58b6ef7f36c9bf86172a223f6ee3b6e8c33f69821abb9f4d08fb8f04f0d26ca",
-  "title": "Pré-parcours logique en 6 étapes, phrases d’action claires & rappels anti-oubli",
-  "notes": [
-    "Nouveau Pré-parcours guidé en 6 étapes logiques (Profil & Matériel → 1re séance → 1re assiette → Frigo/Menu → 3 pesées fiables → Quiz/Académie) : 1 petite ligne discrète « Étape suivante » en haut qui disparaît automatiquement une fois les 6 étapes bouclées, + vue complète dépliable dans le tiroir Outils + guidage par Lumy.",
-    "Tous les outils des 4 tiroirs sont désormais classés par ordre logique d’utilité avec une vraie phrase d’action évocatrice qui explique concrètement ce que tu peux y faire.",
-    "Signaux anti-oubli intelligents : le bouton Outils et chaque ligne du tiroir affichent discrètement ce qui mérite ton attention (produits qui périment, courses à cocher, pesée en retard, anneau presque fermé, sauvegarde JSON)."
-  ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.39.0/PPL-Flux-v1.39.0.apk",
-  "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
+    "version":  "1.40.0",
+    "tag":  "v1.40.0",
+    "minNativeVersion":  "1.19.1",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.40.0.zip",
+    "bundleChecksum":  "b72ef236d00744aceb6009f98c5a7244fffd1916137405b2235e5407adff89f7",
+    "title":  "Audit UX mobile complet : Lumy sans gêne, Spotlight recalibré \u0026 finitions",
+    "notes":  [
+                  "Lumy se pose désormais dans les coins bas de l’écran avec sa bulle juste au-dessus (flèche synchronisée, masquage auto au scroll, zone de réveil 44×48 px) : elle ne recouvre plus aucun bouton ni saisie en séance.",
+                  "Notifications toast déplacées en haut de l’écran (ne masquent plus les tiroirs Outils), bannière micro unique dans Lumy avec croix agrandie, et visite guidée projecteur recalibrée sur toutes les étapes.",
+                  "Finitions UX : écrans Volume \u0026 Jeûne jamais vides (même à 0 séance), titres Express \u0026 Énergie complets sans coupure, remplacement d’ingrédient sans doublon de grammage, compteur pré-parcours aligné et filtres Historique sur 2 lignes propres."
+              ],
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.40.0/PPL-Flux-v1.40.0.apk",
+    "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
