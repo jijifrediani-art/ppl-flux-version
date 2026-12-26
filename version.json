@@ -1,16 +1,15 @@
 {
-  "version": "1.33.0",
-  "tag": "v1.33.0",
+  "version": "1.34.0",
+  "tag": "v1.34.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.33.0.zip",
-  "bundleChecksum": "ac8a47f3cf1c0d1d9038026074853c5b887d76c3cd40babc59e70b9ab24604f8",
-  "title": "Luma (flamme copilote proactive), Tutoriel Projecteur interactif & Interface épurée",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.34.0.zip",
+  "bundleChecksum": "4e85f99992b643ac6b5c24aefc31bc758a299ef8764795860bd4fb6247f73cff",
+  "title": "Pages Plein Écran (Swipe + Retour), zéro cartes empilées & Lumy baladeuse",
   "notes": [
-    "Suppression du bandeau du haut et du nom PPL Flux : les 4 onglets reviennent tout en haut de l’écran.",
-    "Arrivée de Luma, ta petite flamme animée avec visage expressif : elle analyse automatiquement ton historique court et long terme pour te glisser des conseils sans être sollicitée, et regroupe désormais le chat IA + l’Aide par page + le tutoriel.",
-    "Nouveau Tutoriel Projecteur (Spotlight) en 8 étapes : éclaire une seule vraie section à la fois, permet de poser une question directe à Luma sur cette section et demande « J’ai compris · Suivant » avant de passer à la suite.",
-    "Pages nettement raccourcies et épurées sur les 4 onglets (exercices, cartes secondaires et recettes repliés proprement par défaut pour supprimer les longs scrolls)."
+    "Navigation plein écran sur les 4 onglets : fini les cartes empilées à scroller, chaque section occupe sa propre page dédiée directement sur l’écran avec transitions fluides, swipe horizontal, bouton Retour et barre de pastilles 1-tap.",
+    "Tous les onglets et sous-onglets « & » ont été dissociés en pages ciblées (Séance : Lancer · Exercices · Anneaux · Rituel ; Assiette : Repas · Express · Menu · Recettes · Frigo · Courses · Poids · Énergie ; Stats : Palmarès · Trophées · Records · Quiz · Académie 80h · Trajectoire · Analyses · Historique ; Réglages : Profil · Matériel · Séances · Préférences · Données).",
+    "Lumy (ex-Luma) se balade désormais doucement le long des bords de l’écran et t’affiche une bulle de conseils adaptée exactement à la page que tu consultes, avant de se replier discrètement."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.33.0/PPL-Flux-v1.33.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.34.0/PPL-Flux-v1.34.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
