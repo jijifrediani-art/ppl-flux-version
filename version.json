@@ -1,16 +1,16 @@
 {
-  "version": "1.35.0",
-  "tag": "v1.35.0",
+  "version": "1.36.0",
+  "tag": "v1.36.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.35.0.zip",
-  "bundleChecksum": "87c9410996fb5b61987b60c21fea6dd288a47851b2fa39cdd48afec68eef5624",
-  "title": "Lumy libre, plus grande, animée, déplaçable au doigt & mode Repos",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.36.0.zip",
+  "bundleChecksum": "faf744822a04a6d4e32e8717a785c7c61ec4e3027c0116111b6fc9f652eca6fc",
+  "title": "Navigation en tuiles Apple Santé, Mémoire unifiée Lumy, Voix & Mode Séance galvanisant",
   "notes": [
-    "Suppression du bouton « ← Lancer » redondant au-dessus des pastilles : une seule ligne épurée avec une petite flèche retour circulaire.",
-    "Lumy est désormais libre (fini le cercle fermé), agrandie (64 px) et beaucoup plus vivante : intensité de flamme variable, étincelles montantes, petits sautillements, coups d’œil, clignements et expressions faciales enrichies.",
-    "Déplacement manuel libre : attrape et glisse Lumy où tu veux sur l’écran (elle s’incline dans le mouvement !).",
-    "Mode « Reposer » : dis-lui d’aller se reposer depuis sa bulle ou son menu pour qu’elle disparaisse complètement, puis réveille-la en 1 tap à tout moment sur la petite lune discrète au bord droit (ou dans Réglages → Profil)."
+    "Fini la multitude de sous-onglets : chaque grand onglet affiche 1 écran principal épuré + une grille de tuiles visuelles (façon Apple Santé) qui ouvrent chaque outil en plein écran avec un simple « ← Retour » ou swipe vers la droite.",
+    "Mémoire 100 % unifiée pour Lumy : tout ce qu’elle dit (bulles spontanées, questions/réponses du tutoriel, encouragements en séance, commandes vocales et chat) est désormais synchronisé automatiquement dans sa fenêtre Discussion.",
+    "Nouveaux réglages Lumy directement dans son menu : choisis sa taille (48 / 64 / 80 px), active ou masque ses bulles flottantes, active sa voix française à voix haute et le mode galvanisant en séance.",
+    "Personnalité coach enrichie (enthousiaste, empathique mais disciplinée), commandes vocales de navigation (« Ouvre mon frigo », « Académie », « Repose-toi ») et Lumy présente en direct pendant la séance pour te galvaniser sur chaque série et record !"
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.35.0/PPL-Flux-v1.35.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.36.0/PPL-Flux-v1.36.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
