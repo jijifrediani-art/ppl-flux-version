@@ -1,15 +1,16 @@
 {
-  "version": "1.34.0",
-  "tag": "v1.34.0",
+  "version": "1.35.0",
+  "tag": "v1.35.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.34.0.zip",
-  "bundleChecksum": "4e85f99992b643ac6b5c24aefc31bc758a299ef8764795860bd4fb6247f73cff",
-  "title": "Pages Plein Écran (Swipe + Retour), zéro cartes empilées & Lumy baladeuse",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.35.0.zip",
+  "bundleChecksum": "87c9410996fb5b61987b60c21fea6dd288a47851b2fa39cdd48afec68eef5624",
+  "title": "Lumy libre, plus grande, animée, déplaçable au doigt & mode Repos",
   "notes": [
-    "Navigation plein écran sur les 4 onglets : fini les cartes empilées à scroller, chaque section occupe sa propre page dédiée directement sur l’écran avec transitions fluides, swipe horizontal, bouton Retour et barre de pastilles 1-tap.",
-    "Tous les onglets et sous-onglets « & » ont été dissociés en pages ciblées (Séance : Lancer · Exercices · Anneaux · Rituel ; Assiette : Repas · Express · Menu · Recettes · Frigo · Courses · Poids · Énergie ; Stats : Palmarès · Trophées · Records · Quiz · Académie 80h · Trajectoire · Analyses · Historique ; Réglages : Profil · Matériel · Séances · Préférences · Données).",
-    "Lumy (ex-Luma) se balade désormais doucement le long des bords de l’écran et t’affiche une bulle de conseils adaptée exactement à la page que tu consultes, avant de se replier discrètement."
+    "Suppression du bouton « ← Lancer » redondant au-dessus des pastilles : une seule ligne épurée avec une petite flèche retour circulaire.",
+    "Lumy est désormais libre (fini le cercle fermé), agrandie (64 px) et beaucoup plus vivante : intensité de flamme variable, étincelles montantes, petits sautillements, coups d’œil, clignements et expressions faciales enrichies.",
+    "Déplacement manuel libre : attrape et glisse Lumy où tu veux sur l’écran (elle s’incline dans le mouvement !).",
+    "Mode « Reposer » : dis-lui d’aller se reposer depuis sa bulle ou son menu pour qu’elle disparaisse complètement, puis réveille-la en 1 tap à tout moment sur la petite lune discrète au bord droit (ou dans Réglages → Profil)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.34.0/PPL-Flux-v1.34.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.35.0/PPL-Flux-v1.35.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
