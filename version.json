@@ -1,15 +1,16 @@
 {
-  "version": "1.32.0",
-  "tag": "v1.32.0",
+  "version": "1.33.0",
+  "tag": "v1.33.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.32.0.zip",
-  "bundleChecksum": "a22bbc7e0cea65066c7aa2a580dab5feb3d2432fea3593658694157c69f50e47",
-  "title": "Académie pluriannuelle 80h00 (Master Nutrition Moléculaire 10 Niveaux) & Révision continue",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.33.0.zip",
+  "bundleChecksum": "ac8a47f3cf1c0d1d9038026074853c5b887d76c3cd40babc59e70b9ab24604f8",
+  "title": "Luma (flamme copilote proactive), Tutoriel Projecteur interactif & Interface épurée",
   "notes": [
-    "Intégration intégrale de tes recherches Gemini (10 Niveaux de la Nutrition Basique à la Nutrition Moléculaire) dans 4 Cycles Master (50h00 · 18 chapitres · 54 questions d’examen) avec prémisse hypothético-déductive, tableaux comparatifs, schémas mTORC1/hormèse, limites de falsification et Protocole Intégré Journée Type 16/8.",
-    "Académie PPL Flux portée à 80h00 pluriannuelles (Année 1 Socle 30h + Année 2–3 Master Moléculaire 50h · 10 modules · 48 chapitres · 144 questions d’examen).",
-    "Nouvel onglet « Révision Continue (SRS) » : tirages espacés de 5 questions ciblées sur tes chapitres validés pour ancrer les acquis sur plusieurs années (+35 XP)."
+    "Suppression du bandeau du haut et du nom PPL Flux : les 4 onglets reviennent tout en haut de l’écran.",
+    "Arrivée de Luma, ta petite flamme animée avec visage expressif : elle analyse automatiquement ton historique court et long terme pour te glisser des conseils sans être sollicitée, et regroupe désormais le chat IA + l’Aide par page + le tutoriel.",
+    "Nouveau Tutoriel Projecteur (Spotlight) en 8 étapes : éclaire une seule vraie section à la fois, permet de poser une question directe à Luma sur cette section et demande « J’ai compris · Suivant » avant de passer à la suite.",
+    "Pages nettement raccourcies et épurées sur les 4 onglets (exercices, cartes secondaires et recettes repliés proprement par défaut pour supprimer les longs scrolls)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.32.0/PPL-Flux-v1.32.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.33.0/PPL-Flux-v1.33.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
