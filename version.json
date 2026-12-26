@@ -1,16 +1,15 @@
 {
-  "version": "1.36.0",
-  "tag": "v1.36.0",
+  "version": "1.37.0",
+  "tag": "v1.37.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.36.0.zip",
-  "bundleChecksum": "faf744822a04a6d4e32e8717a785c7c61ec4e3027c0116111b6fc9f652eca6fc",
-  "title": "Navigation en tuiles Apple Santé, Mémoire unifiée Lumy, Voix & Mode Séance galvanisant",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.37.0.zip",
+  "bundleChecksum": "6390d7aa03463ce057d70cbaebd49440379b87a7cdaff8bfe55e4dbe75e20e3d",
+  "title": "Écrans ultra-minimalistes + Tiroir « Outils », sélecteur de voix Lumy & micro/TTS natif Android",
   "notes": [
-    "Fini la multitude de sous-onglets : chaque grand onglet affiche 1 écran principal épuré + une grille de tuiles visuelles (façon Apple Santé) qui ouvrent chaque outil en plein écran avec un simple « ← Retour » ou swipe vers la droite.",
-    "Mémoire 100 % unifiée pour Lumy : tout ce qu’elle dit (bulles spontanées, questions/réponses du tutoriel, encouragements en séance, commandes vocales et chat) est désormais synchronisé automatiquement dans sa fenêtre Discussion.",
-    "Nouveaux réglages Lumy directement dans son menu : choisis sa taille (48 / 64 / 80 px), active ou masque ses bulles flottantes, active sa voix française à voix haute et le mode galvanisant en séance.",
-    "Personnalité coach enrichie (enthousiaste, empathique mais disciplinée), commandes vocales de navigation (« Ouvre mon frigo », « Académie », « Repose-toi ») et Lumy présente en direct pendant la séance pour te galvaniser sur chaque série et record !"
+    "Écrans ultra-minimalistes (100 % sans distraction) : chaque onglet affiche uniquement l’essentiel + un unique bouton discret « Outils » en bas qui ouvre un tiroir propre avec tous les écrans secondaires.",
+    "Sélecteur de voix Lumy enrichi dans Lumy → Réglages : 4 styles de coach (Coach Énergique, Posée & Chaleureuse, Galvanisante, Grave & Solide) + choix parmi les voix françaises HD détectées sur ton appareil + bouton Tester avec retour immédiat.",
+    "Correction voix & micro : retour visuel intégré dans la fenêtre Lumy (plus jamais masqué derrière le modal), correction du bug Chrome/WebView sur la synthèse vocale, et ajout côté Android natif (APK v1.37.0) du moteur TextToSpeech natif et des permissions <queries> Android 11+ pour le micro Google."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.36.0/PPL-Flux-v1.36.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.37.0/PPL-Flux-v1.37.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
