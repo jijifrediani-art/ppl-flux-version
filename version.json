@@ -1,15 +1,14 @@
 {
-  "version": "1.37.0",
-  "tag": "v1.37.0",
+  "version": "1.38.0",
+  "tag": "v1.38.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.37.0.zip",
-  "bundleChecksum": "6390d7aa03463ce057d70cbaebd49440379b87a7cdaff8bfe55e4dbe75e20e3d",
-  "title": "Écrans ultra-minimalistes + Tiroir « Outils », sélecteur de voix Lumy & micro/TTS natif Android",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.38.0.zip",
+  "bundleChecksum": "29a586d9bf73c2c10e28a879320d002d7797dee08b163ffaa45b2a5165a9ff5e",
+  "title": "Tiroir « Outils » en lignes pleine largeur & zéro doublon sur Séance",
   "notes": [
-    "Écrans ultra-minimalistes (100 % sans distraction) : chaque onglet affiche uniquement l’essentiel + un unique bouton discret « Outils » en bas qui ouvre un tiroir propre avec tous les écrans secondaires.",
-    "Sélecteur de voix Lumy enrichi dans Lumy → Réglages : 4 styles de coach (Coach Énergique, Posée & Chaleureuse, Galvanisante, Grave & Solide) + choix parmi les voix françaises HD détectées sur ton appareil + bouton Tester avec retour immédiat.",
-    "Correction voix & micro : retour visuel intégré dans la fenêtre Lumy (plus jamais masqué derrière le modal), correction du bug Chrome/WebView sur la synthèse vocale, et ajout côté Android natif (APK v1.37.0) du moteur TextToSpeech natif et des permissions <queries> Android 11+ pour le micro Google."
+    "Nouveau design du tiroir « Outils » : chaque outil s’affiche désormais sur un rectangle pleine largeur (1 ligne par outil avec icône, titre, sous-titre et pastille live), bien plus lisible et agréable au pouce qu’une grille de carrés.",
+    "Suppression du doublon « Exercices » dans le tiroir Outils de l’onglet Séance : le bouton dédié « Voir & adapter les 4 exercices » reste directement sur l’écran principal, et le tiroir Outils affiche uniquement Anneaux et Rituel (Outils 2)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.37.0/PPL-Flux-v1.37.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.38.0/PPL-Flux-v1.38.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
