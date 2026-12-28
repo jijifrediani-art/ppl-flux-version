@@ -1,16 +1,15 @@
 {
-    "version":  "1.44.0",
-    "tag":  "v1.44.0",
+    "version":  "1.45.0",
+    "tag":  "v1.45.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.44.0.zip",
-    "bundleChecksum":  "fe23f908e3fa4c1145da75bbcf518e874960609207a7d6ce7ce55484fafedfa8",
-    "title":  "Fix Basic-Fit à part, Analyses Force/Volume/Assiette/Jeûne auto \u0026 rangement Stats",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.45.0.zip",
+    "bundleChecksum":  "4214d9f66eba1251a1e1644be4e6187b71239bb38a6ad4a40d4d6676e089bf3c",
+    "title":  "Cinématique agrandie, consignes complètes, Verso vertical \u0026 barre basse resserrée",
     "notes":  [
-                  "Correction Basic-Fit : les visites club sont réparties sur des jours variés (réparation auto au lancement) et comptées totalement à part des stats PPL Flux (badge dédié sur Palmarès + filtre PPL Flux / Basic-Fit / Tout dans Historique).",
-                  "Analyses Force \u0026 Volume enrichies : sélecteur visuel par split + courbe interactive + paliers en Force ; fenêtres 7j/14j/30j, équilibre Push/Pull/Legs, 12 muscles avec zones de croissance et courbe de tonnage 6 sem. en Volume.",
-                  "Jeûne mesuré automatiquement depuis l’heure de tes photos d’assiettes et repas (statut en direct, durée moyenne, fenêtre réelle et courbe 14 j) + Analyse Assiette enrichie (courbes Protéines/Calories/Glucides/Eau, équilibre P/G/L, jours ON vs OFF).",
-                  "Rangement Stats réorganisé en 4 espaces clairs (en gardant les 4 onglets) : Suivi \u0026 Parcours (Trajectoire, Records, Historique), Analyses, Défis \u0026 Récompenses (Trophées dissociés de Récompenses), et Savoir (Quiz intégré dans Académie)."
+                  "Cinématique en séance nettement agrandie (214 px) avec affichage intégral de chaque consigne de phase (zéro phrase coupée).",
+                  "Verso restructuré verticalement : cartographie musculaire centrée en haut puis étapes pas à pas et conseil « À éviter » affichés en entier en dessous, le tout sans scroll sur 390×844.",
+                  "Suppression du bouton Tempo redondant en haut de l’exercice (désormais piloté en direct par la timeline synchronisée en bas) et resserrement de la barre chrono + parcours."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.44.0/PPL-Flux-v1.44.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.45.0/PPL-Flux-v1.45.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
