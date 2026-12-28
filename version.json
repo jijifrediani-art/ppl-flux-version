@@ -1,17 +1,16 @@
 {
-    "version":  "1.43.0",
-    "tag":  "v1.43.0",
+    "version":  "1.44.0",
+    "tag":  "v1.44.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.43.0.zip",
-    "bundleChecksum":  "4935389ec3640ebcb3786eb53440a85934fee2f77b44f0037f07b431fa0a1a5e",
-    "title":  "Séance zéro-scroll, Quitter visible, échauffements animés \u0026 timeline synchronisée",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.44.0.zip",
+    "bundleChecksum":  "fe23f908e3fa4c1145da75bbcf518e874960609207a7d6ce7ce55484fafedfa8",
+    "title":  "Fix Basic-Fit à part, Analyses Force/Volume/Assiette/Jeûne auto \u0026 rangement Stats",
     "notes":  [
-                  "Bouton Quitter bien visible en haut à gauche (modal 3 choix : Reprendre, Aller au bilan, Abandonner) et onglets masqués par défaut avec bouton Menu pour les déplier au besoin.",
-                  "Étape 1 État de forme : cliquer un smiley ne saute plus d’étape, et le bilan détaillé (sommeil, fatigue, stress, courbatures, moral) s’affiche directement ouvert sous les smileys.",
-                  "Étape 2 Échauffement : cinématiques animées, conseils Recto/Verso et chrono dédié mouvement par mouvement.",
-                  "Écran Exercice zéro-scroll (Recto \u0026 Verso + saisie + Valider 100 % visibles sans défiler) avec flip Verso et contrôles Variantes/Tempo/Réglage compacts.",
-                  "Nouvelle barre de parcours visuelle en bas (étapes reliées cliquables) intégrant le chrono de repos, le bouton Pause et un miroir en direct synchronisé avec les phases de la cinématique."
+                  "Correction Basic-Fit : les visites club sont réparties sur des jours variés (réparation auto au lancement) et comptées totalement à part des stats PPL Flux (badge dédié sur Palmarès + filtre PPL Flux / Basic-Fit / Tout dans Historique).",
+                  "Analyses Force \u0026 Volume enrichies : sélecteur visuel par split + courbe interactive + paliers en Force ; fenêtres 7j/14j/30j, équilibre Push/Pull/Legs, 12 muscles avec zones de croissance et courbe de tonnage 6 sem. en Volume.",
+                  "Jeûne mesuré automatiquement depuis l’heure de tes photos d’assiettes et repas (statut en direct, durée moyenne, fenêtre réelle et courbe 14 j) + Analyse Assiette enrichie (courbes Protéines/Calories/Glucides/Eau, équilibre P/G/L, jours ON vs OFF).",
+                  "Rangement Stats réorganisé en 4 espaces clairs (en gardant les 4 onglets) : Suivi \u0026 Parcours (Trajectoire, Records, Historique), Analyses, Défis \u0026 Récompenses (Trophées dissociés de Récompenses), et Savoir (Quiz intégré dans Académie)."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.43.0/PPL-Flux-v1.43.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.44.0/PPL-Flux-v1.44.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
