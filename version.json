@@ -1,16 +1,16 @@
 {
-    "version":  "1.47.0",
-    "tag":  "v1.47.0",
+    "version":  "1.48.0",
+    "tag":  "v1.48.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.47.0.zip",
-    "bundleChecksum":  "708a9ac7c47773a848c7a358984bac34a41dae7bc09876409bfcd52f9624c90b",
-    "title":  "Nouveau rangement : Statistiques 5-en-1, Bilan hebdo, Académie \u0026 tiroirs réorganisables",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.48.0.zip",
+    "bundleChecksum":  "79cc22eeeded48cd7d02b3311c694c7cf9a1119bba13ab71c3ad2d3fdcbf59f6",
+    "title":  "TDEE \u0026 Protéines physiologiques, Micronutrition (9 acides aminés), Régularité \u0026 Trajectoire détaillées",
     "notes":  [
-                  "Nouveau sous-tiroir Statistiques (dans Séance -\u003e Outils, entre Anneaux et Bilan) qui réunit en 5 vues liées Trajectoire (+ palmarès \u0026 calendrier), Records, Analyses, Historique et Trophées.",
-                  "Remplacement de Rituel par un vrai Bilan de la semaine : score 7 jours, 4 indicateurs clés et conseils personnalisés calculés à partir de tes séances, de ton volume, de ton assiette, de ton jeûne auto et de ton ressenti.",
-                  "L\u0027onglet Stats devient l\u0027onglet Académie (cours 80h en écran principal, Quiz Musculture et Récompenses dans son tiroir Outils).",
-                  "Retrait de \u0027Par ordre d\u0027utilité\u0027 sur tous les tiroirs et ajout du bouton Ordre pour réorganiser librement les outils de chaque onglet (sauvegardé automatiquement)."
+                  "Calculateur physiologique précis du TDEE (Katch-McArdle sur masse maigre si disponible, sinon Mifflin-St Jeor + NEAT affiné aux pas réels + dépense sport + digestion TEF) et calcul dynamique du besoin en protéines + seuil Leucine/repas.",
+                  "Analyse complète de la micronutrition depuis tes assiettes enregistrées (Moy. 7j ou Jour) : les 9 acides aminés essentiels (score EAA, leucine/repas, acide aminé limitant), 10 vitamines et 9 minéraux/oméga-3/fibres avec conseils en aliments bruts compatibles.",
+                  "Onglets de Statistiques corrigés (grille 3+2 aérée sans écrasement), Objectif + Récap remontés en haut au-dessus des KPIs, pastille Basic-Fit retirée et calendrier unifié (visites salle comptées simplement comme Salle sans données détaillées).",
+                  "Score de régularité cliquable avec détail transparent des 3 piliers (Volume 30j /60, Constance 4 sem /25, Élan /15) + Analyse détaillée de la Trajectoire (vitesse, effet +1 séance/sem, caps datés et scénarios comparés)."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.47.0/PPL-Flux-v1.47.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.48.0/PPL-Flux-v1.48.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
