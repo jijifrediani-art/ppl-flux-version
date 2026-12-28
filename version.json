@@ -1,17 +1,15 @@
 {
-    "version":  "1.41.0",
-    "tag":  "v1.41.0",
+    "version":  "1.42.0",
+    "tag":  "v1.42.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.41.0.zip",
-    "bundleChecksum":  "6605df944999597019c9ce85e6dd8ba5fe325ab72ba36bd279baa6bca3bab4c0",
-    "title":  "Refonte majeure : Vraie IA Lumy, Séance Live 1 série/écran, Graphiques, 48 Trophées \u0026 Académie enrichie",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.42.0.zip",
+    "bundleChecksum":  "1ffe173c39951b38719b6173977e5743e99312d575b7bc1338c9823e737f2411",
+    "title":  "Parcours Séance étape par étape : zéro empilement \u0026 tiroir Parcours en bas",
     "notes":  [
-                  "Lumy branchée sur Gemini 2.5 Flash (sans clé requise) : comprend les questions complexes, dosage calme non-spammy et enregistre automatiquement tes variables psycho-physio (sommeil, stress, motivation, colère, frustration, digestion…).",
-                  "Séance Active Live : cinématique plein écran avec muscles colorés dynamiquement selon la phase, flip Recto/Verso sans scroll, saisie 1 série à la fois avec transition rythmée, et tiroirs Variantes \u0026 Catalogue avec mini-cinématique.",
-                  "Assiette épurée : Ajout Express 1 tap directement sur Mon Assiette + éditeur d’ingrédients IA simplifié (+ Ajouter / ✏️ Corriger / × Retirer).",
-                  "Records \u0026 Corps : courbes interactives par exercice, Composition corporelle (Muscle / Lipides / Eau / IMC), jauge Score de régularité 0–100, import 1-tap de tes 69 visites \u0026 mesures Basic-Fit, et Mon Labo Perso lisible.",
-                  "Rétention \u0026 Savoir : 6 évolutions de flamme Lumy + Couronne + 5 thèmes débloqués par niveau, 48 trophées en 6 catégories, Réglages clarifiés + Détecteur de profil approfondi, et Académie 80h enrichie (Parties 2–3, métaphores \u0026 lexique novice)."
+                  "La séance active devient un vrai parcours linéaire épuré étape par étape : 1. État de forme → 2. Échauffement (2 min) → 3..N. 1 exercice plein écran par page (Recto/Verso + 1 série à la fois) → Dernière étape Bilan \u0026 Clôture.",
+                  "Zéro surcharge : seules les informations utiles à l’instant T sont affichées sur chaque écran.",
+                  "Nouveau tiroir « Parcours · Étape X/Y » en bas (dans le même esprit que Outils) : visualise ton avancement global avec mini-cinématique de chaque exercice, saute à n’importe quelle étape en 1 tap et retrouve les options rapides (Salle/Maison, À jeun/Repas, + Chauffe)."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.41.0/PPL-Flux-v1.41.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.42.0/PPL-Flux-v1.42.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
