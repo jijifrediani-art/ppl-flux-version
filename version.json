@@ -1,15 +1,15 @@
 {
-    "version":  "1.45.0",
-    "tag":  "v1.45.0",
+    "version":  "1.46.0",
+    "tag":  "v1.46.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.45.0.zip",
-    "bundleChecksum":  "4214d9f66eba1251a1e1644be4e6187b71239bb38a6ad4a40d4d6676e089bf3c",
-    "title":  "Cinématique agrandie, consignes complètes, Verso vertical \u0026 barre basse resserrée",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.46.0.zip",
+    "bundleChecksum":  "0708e450d4323a491490122b7f2dd36af2e83ed010d5e7e3274f47d10ab6561d",
+    "title":  "Revue complète des 64 cinématiques \u0026 muscles ciblés (21 corrections)",
     "notes":  [
-                  "Cinématique en séance nettement agrandie (214 px) avec affichage intégral de chaque consigne de phase (zéro phrase coupée).",
-                  "Verso restructuré verticalement : cartographie musculaire centrée en haut puis étapes pas à pas et conseil « À éviter » affichés en entier en dessous, le tout sans scroll sur 390×844.",
-                  "Suppression du bouton Tempo redondant en haut de l’exercice (désormais piloté en direct par la timeline synchronisée en bas) et resserrement de la barre chrono + parcours."
+                  "Correction de 4 cinématiques au geste erroné : Écartés poulie vis-à-vis (poulie désormais derrière toi, convergence devant la poitrine), Écartés haltères (ouverture sur les côtés, plus au-dessus de la tête), Oiseau haltères (ouverture arrière au lieu de devant le visage), et Pompes prise large.",
+                  "Création de 17 nouvelles cinématiques dédiées avec leurs vrais appareils : Pec Deck assis, Reverse Pec Deck, Dips machine (barres parallèles), Hack squat 45°, Rowing appui poitrine, Développé incliné \u0026 épaules machine, Tirage machine convergente, Curl poulie basse, Élévations latérales poulie, Triceps nuque poulie, Pompes Archer, Superman coudes, Élastiques (rowing/curl/triceps) et Curl serviette.",
+                  "Correction des muscles mis en évidence sur Reverse Pec Deck, Slider Leg Curl, Développé épaules machine, Pike au sol et Mollets au sol (alignés à 100 % sur le catalogue)."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.45.0/PPL-Flux-v1.45.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.46.0/PPL-Flux-v1.46.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
