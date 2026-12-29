@@ -1,16 +1,15 @@
 {
-    "version":  "1.55.0",
-    "tag":  "v1.55.0",
+    "version":  "1.56.0",
+    "tag":  "v1.56.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.55.0.zip",
-    "bundleChecksum":  "825c020381c6b1e58856198f0e73a61e634766a463f0c75388115c4002ef99a5",
-    "title":  "Jeûne vulgarisé (GH, cerveau, émotions, longévité), cartes recto/verso \u0026 protocoles équilibrés",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.56.0.zip",
+    "bundleChecksum":  "3c4104d0be080883d52da724e8273be95299ad82e1022b6531b08ac585cbb64a",
+    "title":  "Photo IA calibrée CIQUAL : échelle assiette/couverts, poids net comestible \u0026 détail ligne par ligne",
     "notes":  [
-                  "Explications du jeûne entièrement vulgarisées avec des images simples (chantier, balai automatique, mode hybride, équipe de recyclage) et ajout explicite de l\u0027hormone de croissance (GH), du BDNF/clarté mentale, de la stabilité émotionnelle et de la longévité.",
-                  "Suppression de l\u0027empilement des 2 encadrés : 1 seule carte plus complète et aérée à la fois (toucher ou glisser pour basculer entre Bienfaits \u0026 Hormones et Muscle \u0026 Acides aminés).",
-                  "Rééquilibrage des protocoles selon ta vraie priorité : 16/8 mis en valeur comme référence longévité, focus \u0026 affinage, 14/10 pour l\u0027équilibre muscle/vitalité, et 12/12 uniquement comme option de confort en prise de masse pure.",
-                  "Enrichissement du Module 11 de l\u0027Académie avec ces mêmes repères clairs sur GH, cerveau, émotions et longévité."
+                  "Correction de la surestimation x2 de l\u0027analyse photo IA : nouveau protocole CIQUAL-ANSES imposant la calibration du diamètre d\u0027assiette sur les couverts, le poids NET comestible (ex. 50-55 % de chair sur crustacés entiers) et les valeurs CUITES hydratées sur les féculents/légumineuses.",
+                  "Sommation déterministe en JavaScript à partir du détail ligne par ligne (breakdown) + garde-fous anti-confusion cru/cuit et densité crustacés.",
+                  "Affichage transparent du détail ligne par ligne (poids net estimé, kcal et protéines par aliment + calibration d\u0027assiette) avant validation de la photo."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.55.0/PPL-Flux-v1.55.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.56.0/PPL-Flux-v1.56.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
