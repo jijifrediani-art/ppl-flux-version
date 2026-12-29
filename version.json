@@ -1,15 +1,14 @@
 {
-  "version": "1.59.0",
-  "tag": "v1.59.0",
+  "version": "1.60.0",
+  "tag": "v1.60.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.59.0.zip",
-  "bundleChecksum": "50290e3476efd3e6940e121f6c1a341566a74644a4d546b7b875d0053b2e8b08",
-  "title": "Projections concrètes : Charges en kg & Physique dessiné (SVG morphing)",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.60.0.zip",
+  "bundleChecksum": "6de08c1e4e82f0549b9dddcb43691ef5f3d7e250e2c6e87a5d8729fb56b95793",
+  "title": "Correctif Clé Gemini Android, Sauvegarde Drive/iCloud & Tuto Coffre GitHub",
   "notes": [
-    "Vue Charges concrètes par défaut : projette tes vrais exercices en kg × reps (actuel → 4 sem / 8 sem / 16 sem / 6 mois) avec 1RM estimé et plafond 100 %.",
-    "Vue Physique dessiné : silhouette anatomique interactive Aujourd’hui vs Dans X sem. (V-taper, volume musculaire, taille et définition abdos) calibrée sur tes mesures + simulateur Affiner / Recomp / Prise muscle.",
-    "Les simulateurs de rythme (1/s à 4/s) et +1 séance font évoluer en direct tes charges en kg, ton physique et ta courbe."
+    "Correction du crash Photo IA avec clé Gemini perso sur Android : appels natifs CapacitorHttp + cascade de modèles + bascule automatique vers le mode Auto si quota/clé expirée + bouton Tester dans Réglages → Clé IA.",
+    "Réorganisation de Réglages → Données : Sauvegarde simple Google Drive / iCloud / OneDrive en #1 (0 configuration) et Coffre privé GitHub en option avancée repliée avec tuto débutant 4 étapes."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.59.0/PPL-Flux-v1.59.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.60.0/PPL-Flux-v1.60.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
