@@ -1,17 +1,17 @@
 {
-    "version":  "1.52.0",
-    "tag":  "v1.52.0",
+    "version":  "1.53.0",
+    "tag":  "v1.53.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.52.0.zip",
-    "bundleChecksum":  "fa6bff630764deab7694ba0629ed39eee246f5b8d25053198f2e96144fe3795e",
-    "title":  "Courses \u0026 Stock unifié, visuels de plats sur chaque recette et synchronisation Menu complète",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.53.0.zip",
+    "bundleChecksum":  "a75436e8b9be9269dd661a6665c212047b533a772763166b6d47a2efb1721a41",
+    "title":  "Catalogue 28 recettes uniques (18 Sans GLOA), substitutions, 8 catégories \u0026 grammage stock",
     "notes":  [
-                  "Sections renommées sans \u0027\u0026\u0027 dans Assiette : Cuisine, Courses et Énergie.",
-                  "Courses refondues : fusion de la dictée et de la liste (coche, ajustement des quantités -/+, transfert 1 tap dans Mon stock) + synchronisation automatique sur le Menu (ou bouton direct vers Menu si aucun menu actif).",
-                  "Mon stock élargi à toute la cuisine (retrait du fond de placard permanent) : scan ticket + photo Frigo / Placard (réserves sèches, légumineuses, féculents, fruits \u0026 légumes) et affichage en grille visuelle 2 colonnes.",
-                  "Visuels de plats générés sur chaque recette (Mon Menu, fiche Recette et galerie Tout voir en grille photo 2 colonnes) + filtres clarifiés (Recommandé, Mon stock, \u003c= 15 min, Vitamines +) avec explication directe.",
-                  "Calcul consolidé des courses corrigé : inclut désormais aussi les réserves sèches/placard manquantes et met à jour les quantités lors des re-synchronisations."
+                  "Catalogue de recettes dédoublonné et enrichi : 28 plats 100 % distincts dont 18 certifiés Sans GLOA (sans gluten, lactose/lait, œufs ni arachides), chacun rédigé en 5 étapes culinaires détaillées + astuce chef.",
+                  "Onglet Substitutions ajouté sur chaque recette pour remplacer facilement les protéines, légumes ou féculents selon tes goûts ou ton stock.",
+                  "Filtres Recettes simplifiés sans redondance : Mon stock et Vitamines + sont fusionnés dans Recommandé ; nouveaux filtres Recommandé, Tout, \u003c= 15 min et Sans GLOA.",
+                  "Mon stock affiche désormais le grammage équivalent en direct à côté des parts (ex. 3 parts · ~450 g) et couvre 8 catégories complètes (Viandes \u0026 Œufs, Poissons, Légumes, Fruits, Laitages, Légumineuses, Féculents, Huiles \u0026 Épices).",
+                  "Correction de l\u0027ajout aux courses depuis Énergie -\u003e Micro : incrémente les quantités des ingrédients déjà présents et affiche le décompte exact (nouveaux ajoutés vs quantités augmentées)."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.52.0/PPL-Flux-v1.52.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.53.0/PPL-Flux-v1.53.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
