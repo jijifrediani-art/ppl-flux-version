@@ -1,14 +1,15 @@
 {
-  "version": "1.60.0",
-  "tag": "v1.60.0",
+  "version": "1.61.0",
+  "tag": "v1.61.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.60.0.zip",
-  "bundleChecksum": "6de08c1e4e82f0549b9dddcb43691ef5f3d7e250e2c6e87a5d8729fb56b95793",
-  "title": "Correctif Clé Gemini Android, Sauvegarde Drive/iCloud & Tuto Coffre GitHub",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.61.0.zip",
+  "bundleChecksum": "7d8019162f49d302b94be19e16a920324032b5549e851cf3dae92ae99aab5e6c",
+  "title": "Harmonisation UX complète : zéro sous-onglet aligné et écrans allégés",
   "notes": [
-    "Correction du crash Photo IA avec clé Gemini perso sur Android : appels natifs CapacitorHttp + cascade de modèles + bascule automatique vers le mode Auto si quota/clé expirée + bouton Tester dans Réglages → Clé IA.",
-    "Réorganisation de Réglages → Données : Sauvegarde simple Google Drive / iCloud / OneDrive en #1 (0 configuration) et Coffre privé GitHub en option avancée repliée avec tuto débutant 4 étapes."
+    "Suppression des derniers sous-onglets alignés au profit des tiroirs imbriqués + swipe gauche/droite : Réglages (Préférences 5 écrans, Données 3 écrans), Académie (cursus et étapes de chapitre), Quiz Musculture / Nutri Express et Récompenses.",
+    "Désengorgement massif des écrans longs : Trajectoire (Projection concrète en tête), Analyses (sélecteur unique), Historique (filtres repliés + pagination par 10), Trophées (-66 % de scroll, pagination par 8), Micro et Jeûne.",
+    "Réinitialisation automatique du scroll en haut d’écran à chaque changement de sous-tiroir + harmonisation des compteurs Académie (84h30 · 11 modules)."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.60.0/PPL-Flux-v1.60.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.61.0/PPL-Flux-v1.61.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
