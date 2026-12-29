@@ -1,16 +1,16 @@
 {
-    "version":  "1.49.0",
-    "tag":  "v1.49.0",
+    "version":  "1.50.0",
+    "tag":  "v1.50.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.49.0.zip",
-    "bundleChecksum":  "f7dd60e93ead90fad2c22f0bb4148a57ce58b209452c723380ebbea14d06f887",
-    "title":  "Audit UX complet : 14 corrections (Lumy sans gêne, modales Récap/Mobilité, coaching local \u0026 courbes)",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.50.0.zip",
+    "bundleChecksum":  "f8dbe3686bdbf5e1ae90072ed134f91ab20a08dc23e352bcb3dd2fc7f90ebbaa",
+    "title":  "Coaching adaptatif bouclé (Micro -\u003e Recettes/Courses, Allègement fatigue \u0026 Mémo machine) + Finitions UX",
     "notes":  [
-                  "Lumy reste désormais discret dans le coin bas-droit sans jamais recouvrir tes boutons/séries, ses bulles s\u0027affichent en bandeau haut, et la discussion filtre par défaut tes échanges directs (sans bruit des bulles de navigation).",
-                  "Coaching hors-ligne enrichi : Lumy combine désormais fatigue + séance visée + quoi manger avant et extrait à la fois l\u0027énergie et la motivation/envie.",
-                  "Modales Récap mensuel et Mobilité express rendues en plein écran (portail React) : plus aucun écran flouté ni en-tête tronqué.",
-                  "Corrections analytiques \u0026 lisibilité : dates réelles JJ/MM sur les graphiques nutrition, badge 7 jours cohérent sur le Bilan, horaires de jeûne démo réalistes (16/8), grille 3x2 pour Analyses et enveloppement propre pour Trophées, alerte Leucine nuancée, et nettoyage des consignes/variantes Presse à cuisses."
+                  "Boucle Micronutrition -\u003e Recettes \u0026 Courses : les plats bruts qui comblent tes manques de la semaine (ex. Vit. D, Magnésium, Oméga-3) remontent automatiquement dans Micro \u0026 EAA (avec ajout aux Courses en 1 tap) et sont badgés dans Recettes.",
+                  "Séance adaptative intelligente : détection de fatigue (Hooper / énergie basse) avec bouton 1-tap Alléger (-12 %) directement sur tes séries, plus mémo de réglage machine visible et éditable en 1 tap sous le titre de l\u0027exercice.",
+                  "Vrais thèmes visuels dynamiques (Nuit Boréale, Émeraude Profond, Or \u0026 Obsidienne changent les accents, la navigation et le bouton principal).",
+                  "Finitions UX : écran principal Réglages épuré (Outils visible sans scroller), onglet Objectifs séparé de Chrono, Menu calé sur les vrais moments de la journée, Nutri Express neutralisé pour tous les profils et retour contextuel Académie -\u003e Stats."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.49.0/PPL-Flux-v1.49.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.50.0/PPL-Flux-v1.50.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
