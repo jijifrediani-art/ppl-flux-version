@@ -1,16 +1,17 @@
 {
-    "version":  "1.51.0",
-    "tag":  "v1.51.0",
+    "version":  "1.52.0",
+    "tag":  "v1.52.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.51.0.zip",
-    "bundleChecksum":  "f9de84ed937fd8a84452aa69def9555fc78df1cd92181e1782538f62a5d869ca",
-    "title":  "Assiette ultra-épurée (3 espaces fusionnés), Menus/Recettes 1 focus \u0026 saisie TDEE réparée",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.52.0.zip",
+    "bundleChecksum":  "fa6bff630764deab7694ba0629ed39eee246f5b8d25053198f2e96144fe3795e",
+    "title":  "Courses \u0026 Stock unifié, visuels de plats sur chaque recette et synchronisation Menu complète",
     "notes":  [
-                  "Tiroir Assiette simplifié de 6 à 3 espaces ultra-cohérents : Menus \u0026 Recettes, Frigo \u0026 Courses et Corps \u0026 Énergie.",
-                  "Refonte complète de Menus \u0026 Recettes (zéro long scroll) : Mon Menu affiche 1 seul jour à la fois (J1..J5) avec clic direct vers la recette, Recettes affiche 1 plat à la fois avec multiplicateur, toggle Ingrédients/Préparation et tiroir Tout voir, plus Créer IA.",
-                  "Fusion de Frigo + Courses (2 onglets propres au même endroit) et de Poids \u0026 Corps + Énergie (4 onglets : Corps, Énergie, Micro, TDEE).",
-                  "Correction de la saisie libre Âge \u0026 Taille dans Calcul TDEE (clavier fluide sans retour arrière bloqué + boutons -/+), et retrait du bouton Stats dans l\u0027en-tête d\u0027Académie."
+                  "Sections renommées sans \u0027\u0026\u0027 dans Assiette : Cuisine, Courses et Énergie.",
+                  "Courses refondues : fusion de la dictée et de la liste (coche, ajustement des quantités -/+, transfert 1 tap dans Mon stock) + synchronisation automatique sur le Menu (ou bouton direct vers Menu si aucun menu actif).",
+                  "Mon stock élargi à toute la cuisine (retrait du fond de placard permanent) : scan ticket + photo Frigo / Placard (réserves sèches, légumineuses, féculents, fruits \u0026 légumes) et affichage en grille visuelle 2 colonnes.",
+                  "Visuels de plats générés sur chaque recette (Mon Menu, fiche Recette et galerie Tout voir en grille photo 2 colonnes) + filtres clarifiés (Recommandé, Mon stock, \u003c= 15 min, Vitamines +) avec explication directe.",
+                  "Calcul consolidé des courses corrigé : inclut désormais aussi les réserves sèches/placard manquantes et met à jour les quantités lors des re-synchronisations."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.51.0/PPL-Flux-v1.51.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.52.0/PPL-Flux-v1.52.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
