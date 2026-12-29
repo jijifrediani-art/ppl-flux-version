@@ -1,16 +1,16 @@
 {
-    "version":  "1.48.0",
-    "tag":  "v1.48.0",
+    "version":  "1.49.0",
+    "tag":  "v1.49.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.48.0.zip",
-    "bundleChecksum":  "79cc22eeeded48cd7d02b3311c694c7cf9a1119bba13ab71c3ad2d3fdcbf59f6",
-    "title":  "TDEE \u0026 Protéines physiologiques, Micronutrition (9 acides aminés), Régularité \u0026 Trajectoire détaillées",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.49.0.zip",
+    "bundleChecksum":  "f7dd60e93ead90fad2c22f0bb4148a57ce58b209452c723380ebbea14d06f887",
+    "title":  "Audit UX complet : 14 corrections (Lumy sans gêne, modales Récap/Mobilité, coaching local \u0026 courbes)",
     "notes":  [
-                  "Calculateur physiologique précis du TDEE (Katch-McArdle sur masse maigre si disponible, sinon Mifflin-St Jeor + NEAT affiné aux pas réels + dépense sport + digestion TEF) et calcul dynamique du besoin en protéines + seuil Leucine/repas.",
-                  "Analyse complète de la micronutrition depuis tes assiettes enregistrées (Moy. 7j ou Jour) : les 9 acides aminés essentiels (score EAA, leucine/repas, acide aminé limitant), 10 vitamines et 9 minéraux/oméga-3/fibres avec conseils en aliments bruts compatibles.",
-                  "Onglets de Statistiques corrigés (grille 3+2 aérée sans écrasement), Objectif + Récap remontés en haut au-dessus des KPIs, pastille Basic-Fit retirée et calendrier unifié (visites salle comptées simplement comme Salle sans données détaillées).",
-                  "Score de régularité cliquable avec détail transparent des 3 piliers (Volume 30j /60, Constance 4 sem /25, Élan /15) + Analyse détaillée de la Trajectoire (vitesse, effet +1 séance/sem, caps datés et scénarios comparés)."
+                  "Lumy reste désormais discret dans le coin bas-droit sans jamais recouvrir tes boutons/séries, ses bulles s\u0027affichent en bandeau haut, et la discussion filtre par défaut tes échanges directs (sans bruit des bulles de navigation).",
+                  "Coaching hors-ligne enrichi : Lumy combine désormais fatigue + séance visée + quoi manger avant et extrait à la fois l\u0027énergie et la motivation/envie.",
+                  "Modales Récap mensuel et Mobilité express rendues en plein écran (portail React) : plus aucun écran flouté ni en-tête tronqué.",
+                  "Corrections analytiques \u0026 lisibilité : dates réelles JJ/MM sur les graphiques nutrition, badge 7 jours cohérent sur le Bilan, horaires de jeûne démo réalistes (16/8), grille 3x2 pour Analyses et enveloppement propre pour Trophées, alerte Leucine nuancée, et nettoyage des consignes/variantes Presse à cuisses."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.48.0/PPL-Flux-v1.48.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.49.0/PPL-Flux-v1.49.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
