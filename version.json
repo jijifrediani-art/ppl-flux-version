@@ -1,17 +1,17 @@
 {
-    "version":  "1.53.0",
-    "tag":  "v1.53.0",
+    "version":  "1.54.0",
+    "tag":  "v1.54.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.53.0.zip",
-    "bundleChecksum":  "a75436e8b9be9269dd661a6665c212047b533a772763166b6d47a2efb1721a41",
-    "title":  "Catalogue 28 recettes uniques (18 Sans GLOA), substitutions, 8 catégories \u0026 grammage stock",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.54.0.zip",
+    "bundleChecksum":  "00ddcd7f966d6ad290b0db11867f2eec077b0d15ee6e40f4b4fc83c7dffd6d34",
+    "title":  "Tiroirs imbriqués + swipe ←/→, module Jeûne temps réel \u0026 cours Académie",
     "notes":  [
-                  "Catalogue de recettes dédoublonné et enrichi : 28 plats 100 % distincts dont 18 certifiés Sans GLOA (sans gluten, lactose/lait, œufs ni arachides), chacun rédigé en 5 étapes culinaires détaillées + astuce chef.",
-                  "Onglet Substitutions ajouté sur chaque recette pour remplacer facilement les protéines, légumes ou féculents selon tes goûts ou ton stock.",
-                  "Filtres Recettes simplifiés sans redondance : Mon stock et Vitamines + sont fusionnés dans Recommandé ; nouveaux filtres Recommandé, Tout, \u003c= 15 min et Sans GLOA.",
-                  "Mon stock affiche désormais le grammage équivalent en direct à côté des parts (ex. 3 parts · ~450 g) et couvre 8 catégories complètes (Viandes \u0026 Œufs, Poissons, Légumes, Fruits, Laitages, Légumineuses, Féculents, Huiles \u0026 Épices).",
-                  "Correction de l\u0027ajout aux courses depuis Énergie -\u003e Micro : incrémente les quantités des ingrédients déjà présents et affiche le décompte exact (nouveaux ajoutés vs quantités augmentées)."
+                  "Tiroirs dans les tiroirs \u0026 swipe gauche/droite : suppression des barres de sous-onglets sur Cuisine, Courses, Jeûne, Énergie et Statistiques au profit de sous-tiroirs fluides + navigation par glissement latéral.",
+                  "Nouveau module complet Jeûne dans Assiette -\u003e Outils (et pastille cliquable en direct sur Mon Assiette) : chrono live, courbe physiologique tracée en temps réel (0h -\u003e 24h) avec heure exacte de rupture.",
+                  "Synchronisation physiologique heure par heure : bénéfices actifs (insuline, lipolyse, GH, AMPK, autophagie) face aux limites scientifiques sur le muscle et le pool d\u0027acides aminés (mTOR vs AMPK, pulses de leucine).",
+                  "Paramétrage sur mesure (12/12, 14/10, 16/8, 18/6, 20/4 ou 10h-24h, ajustement du dernier repas) + Analyse 14 jours (courbe historique, sport vs repos, pulses de leucine).",
+                  "Nouveau Module 11 dans l\u0027Académie (4h30 · 3 chapitres + quiz) dédié au Jeûne Intermittent, à la physiologie cellulaire et au consensus scientifique actuel sur l\u0027hypertrophie musculaire."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.53.0/PPL-Flux-v1.53.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.54.0/PPL-Flux-v1.54.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
