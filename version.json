@@ -1,14 +1,15 @@
 {
-    "version":  "1.58.0",
-    "tag":  "v1.58.0",
-    "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.58.0.zip",
-    "bundleChecksum":  "b8722a21d3333cbcf80886ada4a22956841dda4626b2f84865e2abf70c57dd9c",
-    "title":  "Export JSON \u0026 Sauver (Fichiers/Drive) réparé sur Android WebView",
-    "notes":  [
-                  "Correction du bouton Sauver (Fichiers / Drive) qui ne faisait rien dans l\u0027app Android : partage natif texte/fichier Web Share + copie presse-papiers infaillible (sans miniatures base64 trop lourdes) + panneau JSON visible immédiatement à l\u0027écran.",
-                  "Affichage du bandeau de confirmation directement dans la carte Sauvegarde."
-              ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.58.0/PPL-Flux-v1.58.0.apk",
-    "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
+  "version": "1.59.0",
+  "tag": "v1.59.0",
+  "minNativeVersion": "1.19.1",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.59.0.zip",
+  "bundleChecksum": "50290e3476efd3e6940e121f6c1a341566a74644a4d546b7b875d0053b2e8b08",
+  "title": "Projections concrètes : Charges en kg & Physique dessiné (SVG morphing)",
+  "notes": [
+    "Vue Charges concrètes par défaut : projette tes vrais exercices en kg × reps (actuel → 4 sem / 8 sem / 16 sem / 6 mois) avec 1RM estimé et plafond 100 %.",
+    "Vue Physique dessiné : silhouette anatomique interactive Aujourd’hui vs Dans X sem. (V-taper, volume musculaire, taille et définition abdos) calibrée sur tes mesures + simulateur Affiner / Recomp / Prise muscle.",
+    "Les simulateurs de rythme (1/s à 4/s) et +1 séance font évoluer en direct tes charges en kg, ton physique et ta courbe."
+  ],
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.59.0/PPL-Flux-v1.59.0.apk",
+  "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
