@@ -1,15 +1,14 @@
 {
-    "version":  "1.56.0",
-    "tag":  "v1.56.0",
+    "version":  "1.57.0",
+    "tag":  "v1.57.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.56.0.zip",
-    "bundleChecksum":  "3c4104d0be080883d52da724e8273be95299ad82e1022b6531b08ac585cbb64a",
-    "title":  "Photo IA calibrée CIQUAL : échelle assiette/couverts, poids net comestible \u0026 détail ligne par ligne",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.57.0.zip",
+    "bundleChecksum":  "fce2899509fc9551ff9e431622d6bbf8ff393d0b06738ad9d6446653c331828a",
+    "title":  "Sauvegarde Cloud privée (connexion directe Antigravity) \u0026 détail des sources macro/micro",
     "notes":  [
-                  "Correction de la surestimation x2 de l\u0027analyse photo IA : nouveau protocole CIQUAL-ANSES imposant la calibration du diamètre d\u0027assiette sur les couverts, le poids NET comestible (ex. 50-55 % de chair sur crustacés entiers) et les valeurs CUITES hydratées sur les féculents/légumineuses.",
-                  "Sommation déterministe en JavaScript à partir du détail ligne par ligne (breakdown) + garde-fous anti-confusion cru/cuit et densité crustacés.",
-                  "Affichage transparent du détail ligne par ligne (poids net estimé, kcal et protéines par aliment + calibration d\u0027assiette) avant validation de la photo."
+                  "Nouveau module Cloud Privé \u0026 Connexion Antigravity dans Réglages -\u003e Outils -\u003e Données -\u003e Sauvegarde : sauvegarde et restauration 1 tap (et mode Auto) directement dans ton dépôt privé GitHub (cloud-backup/ppl-flux-sync.json) pour qu\u0027Antigravity puisse analyser ou corriger tes vraies données sur simple demande.",
+                  "Traçabilité complète macro \u0026 micronutriments dans Assiette -\u003e Outils -\u003e Énergie -\u003e Micro : ajout d\u0027un onglet Macros (Calories, Protéines, Glucides, Lipides) et détail cliquable sur chaque macro, acide aminé essentiel (9 EAA), vitamine et minéral montrant exactement quels repas enregistrés contribuent au taux affiché (+quantité, %, date et groupe d\u0027aliments)."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.56.0/PPL-Flux-v1.56.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.57.0/PPL-Flux-v1.57.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
