@@ -1,17 +1,16 @@
 {
-    "version":  "1.54.0",
-    "tag":  "v1.54.0",
+    "version":  "1.55.0",
+    "tag":  "v1.55.0",
     "minNativeVersion":  "1.19.1",
-    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.54.0.zip",
-    "bundleChecksum":  "00ddcd7f966d6ad290b0db11867f2eec077b0d15ee6e40f4b4fc83c7dffd6d34",
-    "title":  "Tiroirs imbriqués + swipe ←/→, module Jeûne temps réel \u0026 cours Académie",
+    "bundleUrl":  "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.55.0.zip",
+    "bundleChecksum":  "825c020381c6b1e58856198f0e73a61e634766a463f0c75388115c4002ef99a5",
+    "title":  "Jeûne vulgarisé (GH, cerveau, émotions, longévité), cartes recto/verso \u0026 protocoles équilibrés",
     "notes":  [
-                  "Tiroirs dans les tiroirs \u0026 swipe gauche/droite : suppression des barres de sous-onglets sur Cuisine, Courses, Jeûne, Énergie et Statistiques au profit de sous-tiroirs fluides + navigation par glissement latéral.",
-                  "Nouveau module complet Jeûne dans Assiette -\u003e Outils (et pastille cliquable en direct sur Mon Assiette) : chrono live, courbe physiologique tracée en temps réel (0h -\u003e 24h) avec heure exacte de rupture.",
-                  "Synchronisation physiologique heure par heure : bénéfices actifs (insuline, lipolyse, GH, AMPK, autophagie) face aux limites scientifiques sur le muscle et le pool d\u0027acides aminés (mTOR vs AMPK, pulses de leucine).",
-                  "Paramétrage sur mesure (12/12, 14/10, 16/8, 18/6, 20/4 ou 10h-24h, ajustement du dernier repas) + Analyse 14 jours (courbe historique, sport vs repos, pulses de leucine).",
-                  "Nouveau Module 11 dans l\u0027Académie (4h30 · 3 chapitres + quiz) dédié au Jeûne Intermittent, à la physiologie cellulaire et au consensus scientifique actuel sur l\u0027hypertrophie musculaire."
+                  "Explications du jeûne entièrement vulgarisées avec des images simples (chantier, balai automatique, mode hybride, équipe de recyclage) et ajout explicite de l\u0027hormone de croissance (GH), du BDNF/clarté mentale, de la stabilité émotionnelle et de la longévité.",
+                  "Suppression de l\u0027empilement des 2 encadrés : 1 seule carte plus complète et aérée à la fois (toucher ou glisser pour basculer entre Bienfaits \u0026 Hormones et Muscle \u0026 Acides aminés).",
+                  "Rééquilibrage des protocoles selon ta vraie priorité : 16/8 mis en valeur comme référence longévité, focus \u0026 affinage, 14/10 pour l\u0027équilibre muscle/vitalité, et 12/12 uniquement comme option de confort en prise de masse pure.",
+                  "Enrichissement du Module 11 de l\u0027Académie avec ces mêmes repères clairs sur GH, cerveau, émotions et longévité."
               ],
-    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.54.0/PPL-Flux-v1.54.0.apk",
+    "downloadUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.55.0/PPL-Flux-v1.55.0.apk",
     "releaseUrl":  "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
