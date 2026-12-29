@@ -1,15 +1,16 @@
 {
-  "version": "1.61.0",
-  "tag": "v1.61.0",
+  "version": "1.62.0",
+  "tag": "v1.62.0",
   "minNativeVersion": "1.19.1",
-  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.61.0.zip",
-  "bundleChecksum": "7d8019162f49d302b94be19e16a920324032b5549e851cf3dae92ae99aab5e6c",
-  "title": "Harmonisation UX complète : zéro sous-onglet aligné et écrans allégés",
+  "bundleUrl": "https://raw.githubusercontent.com/jijifrediani-art/ppl-flux-version/main/bundles/ppl-flux-v1.62.0.zip",
+  "bundleChecksum": "c68ade5dda3116a3997a90c1b7b369675cc981755cd4949890db01e611d9947c",
+  "title": "Repas du jour enrichi, Module Sommeil, TDEE exhaustif et Capteurs / Apps Santé",
   "notes": [
-    "Suppression des derniers sous-onglets alignés au profit des tiroirs imbriqués + swipe gauche/droite : Réglages (Préférences 5 écrans, Données 3 écrans), Académie (cursus et étapes de chapitre), Quiz Musculture / Nutri Express et Récompenses.",
-    "Désengorgement massif des écrans longs : Trajectoire (Projection concrète en tête), Analyses (sélecteur unique), Historique (filtres repliés + pagination par 10), Trophées (-66 % de scroll, pagination par 8), Micro et Jeûne.",
-    "Réinitialisation automatique du scroll en haut d’écran à chaque changement de sous-tiroir + harmonisation des compteurs Académie (84h30 · 11 modules)."
+    "Repas du jour enrichi dans Assiette : heure de saisie modifiable, macros complètes (kcal · P · G · L · % jour · Leucine mTOR), barre de répartition, densité protéique et top 6 micronutriments/acides aminés par plat.",
+    "Nouveau module dédié Sommeil (Assiette → Outils → Sommeil) : coucher/lever auto-calculé, qualité, réveils, fatigue matinale, coup de barre, siestes (durée et fréquence), facteurs et bilan 14 j lié au TDEE.",
+    "Calcul TDEE physiologique exhaustif (Cunningham-Katch sur masse maigre + posture métier × heures + pas réels + cardio hors muscu + impact sommeil/stress + TEF réel + indice de précision).",
+    "Nouveau hub Capteurs · Apps (Énergie → Capteurs · Apps) : connexion Bluetooth directe (BLE) aux montres et capteurs cardiaques (Polar, Garmin, Wahoo, Decathlon, Coospo), import universel CSV/JSON/XML (Garmin, Samsung Health, Google Fit, Apple Santé, Fitbit, Withings, Zepp) et synchro directe Strava."
   ],
-  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.61.0/PPL-Flux-v1.61.0.apk",
+  "downloadUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/download/v1.62.0/PPL-Flux-v1.62.0.apk",
   "releaseUrl": "https://github.com/jijifrediani-art/ppl-flux/releases/latest"
 }
